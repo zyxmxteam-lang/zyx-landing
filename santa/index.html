@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santa Claus para tu negocio · ZYX</title>
+<meta name="description" content="Santa Claus anuncia tu negocio con tu nombre, tu oferta y tu ciudad. Tú nos das los datos, nosotros escribimos el guion. Paquetes de 3 y 5: 48 h desde que aprueban los guiones. Paquete de 10: 5 videos en 48 h y el resto en 72 h desde que aprueban los guiones, sujeto a cupo confirmado.">
+<meta name="theme-color" content="#070605">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='30' text-anchor='middle' fill='%23fff' letter-spacing='-2'%3EZYX%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#070605;--card:#0d0b0a;--line:#211c19;--line2:#2e2723;
+  --ink:#f6f1ea;--mute:#a59d94;--dim:#6f675f;
+  --red:#c8352b;--red2:#e0493d;--gold:#e7c48d;--pine:#1f3a2e;
+  --r:24px;--max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:'Geist',system-ui,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.mono{font-family:'Geist Mono',ui-monospace,monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.it{font-style:italic}
+.gold{color:var(--gold)}
+.mute{color:var(--mute)}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(32px,6vw,56px)}
+section{padding:88px 0;position:relative}
+.eyebrow{color:var(--gold);margin-bottom:18px;display:inline-flex;gap:10px;align-items:center}
+.eyebrow::before{content:"";width:18px;height:1px;background:var(--gold);opacity:.6}
+.lead{color:var(--mute);font-size:17px;max-width:560px;margin-top:16px}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:500;font-size:15.5px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,border-color .25s}
+.btn:active{transform:scale(.98)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red2)}
+.btn-ghost{border-color:var(--line2);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--gold)}
+.btn-wa{background:#1f8f4e;color:#fff}
+.btn-wa:hover{background:#25a35a}
+.btn svg{width:18px;height:18px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,6,5,.72);border-bottom:1px solid rgba(33,28,25,.7)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:700;letter-spacing:-.04em;font-size:20px}
+.logo small{font-weight:400;color:var(--mute);font-size:13px;letter-spacing:0;margin-left:8px}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+
+/* hero */
+.hero{padding:56px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -30% auto;height:120%;background:radial-gradient(50% 45% at 70% 30%,rgba(200,53,43,.22),transparent 70%),radial-gradient(40% 40% at 15% 10%,rgba(231,196,141,.10),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;gap:44px;position:relative}
+.hero h1{font-size:clamp(44px,10vw,92px)}
+.hero h1 .serif{font-size:1.06em;letter-spacing:-.01em}
+.hero .lead{font-size:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;color:var(--mute);font-size:14px}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.deadline-mini{margin-top:28px;display:inline-flex;flex-wrap:wrap;gap:10px;align-items:center;border:1px solid var(--line2);border-radius:999px;padding:8px 16px 8px 12px;font-size:14px;background:rgba(13,11,10,.7)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 0 rgba(224,73,61,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(224,73,61,0)}100%{box-shadow:0 0 0 0 rgba(224,73,61,0)}}
+
+/* phone mock */
+.phone{position:relative;width:min(300px,78vw);aspect-ratio:9/16;margin:0 auto;border-radius:34px;border:1px solid var(--line2);background:linear-gradient(170deg,#1a1210 0%,#0c0a09 60%);overflow:hidden;box-shadow:0 40px 90px -30px rgba(200,53,43,.35)}
+.phone video{width:100%;height:100%;object-fit:cover}
+.ph-empty{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:22px}
+.ph-top{display:flex;justify-content:space-between;color:var(--mute)}
+.ph-santa{align-self:center;width:62%;opacity:.95}
+.ph-cap{background:rgba(0,0,0,.55);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.3;text-align:center}
+.ph-cap b{color:var(--gold);font-weight:600}
+.ph-tag{position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);font-size:11px;color:var(--dim);padding:6px 10px;white-space:nowrap}
+
+/* ejemplos */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 14px;margin:34px -20px 0;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.vf{position:relative;flex:0 0 230px;aspect-ratio:9/16;border-radius:22px;border:1px solid var(--line);overflow:hidden;scroll-snap-align:start;background:linear-gradient(165deg,#15100e,#0a0908);display:flex;flex-direction:column;justify-content:space-between;padding:16px}
+.vf video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vf .g{color:var(--gold)}
+.vf p{font-size:14.5px;line-height:1.35}
+.vf .ph{font-size:12px;color:var(--dim)}
+.note{font-size:13px;color:var(--dim);margin-top:10px}
+
+/* pasos */
+.steps{display:grid;gap:14px;margin-top:40px}
+.step{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:26px}
+.step .n{font-family:'Instrument Serif',serif;font-size:44px;line-height:1;color:var(--gold)}
+.step h3{font-size:21px;margin:14px 0 8px}
+.step p{color:var(--mute);font-size:15px}
+
+/* paquetes */
+.packs{display:grid;gap:14px;margin-top:40px}
+.pack{position:relative;border:1px solid var(--line);background:var(--card);border-radius:28px;padding:28px 24px;display:flex;flex-direction:column}
+.pack.hot{border-color:rgba(231,196,141,.45);background:linear-gradient(180deg,rgba(200,53,43,.10),var(--card) 40%)}
+.badge{position:absolute;top:-12px;left:24px;background:var(--gold);color:#1a120c;border-radius:999px;padding:4px 12px;font-size:11px}
+.pack h3{font-size:26px}
+.pack .qty{color:var(--mute);margin-top:4px}
+.price{margin:22px 0 4px;font-size:44px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.price small{font-size:15px;font-weight:400;color:var(--mute);letter-spacing:0}
+.price-q{margin:22px 0 4px;font-family:'Instrument Serif',serif;font-style:italic;font-size:30px;color:var(--gold);line-height:1.1}
+.per{color:var(--dim);font-size:13px;min-height:20px}
+.pack ul{list-style:none;margin:20px 0 26px;display:grid;gap:10px;font-size:15px}
+.pack li{display:flex;gap:10px;color:#ddd5cb}
+.pack li::before{content:"";flex:0 0 14px;height:14px;margin-top:5px;border-radius:50%;border:1px solid var(--gold);background:radial-gradient(circle,var(--gold) 0 2.5px,transparent 3px)}
+.pack .btn{margin-top:auto;width:100%}
+.guar{margin-top:18px;border:1px dashed var(--line2);border-radius:var(--r);padding:20px 22px;display:grid;gap:6px}
+.guar b{font-weight:500}
+
+/* necesitamos */
+.need{display:grid;gap:10px;margin-top:34px}
+.need div{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid var(--line);padding:16px 0}
+.need .k{flex:0 0 34px;color:var(--gold)}
+.need p{color:var(--mute);font-size:15px}
+.need b{color:var(--ink);font-weight:500;display:block}
+
+/* cuenta regresiva */
+.cd-box{border:1px solid var(--line2);border-radius:32px;padding:34px 22px;background:radial-gradient(80% 120% at 50% 0%,rgba(200,53,43,.16),transparent 60%),var(--card);text-align:center}
+.cd{display:flex;justify-content:center;gap:10px;margin:26px 0 12px}
+.cd div{min-width:68px;border:1px solid var(--line2);border-radius:16px;padding:12px 6px;background:rgba(0,0,0,.35)}
+.cd b{display:block;font-size:34px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.cd span{font-size:10.5px;color:var(--mute)}
+.tandas{display:grid;gap:8px;margin-top:28px;text-align:left}
+.tanda{display:flex;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px}
+.tanda.on{border-color:rgba(231,196,141,.5)}
+.tanda.off{opacity:.4;text-decoration:line-through}
+.tanda .when{color:var(--mute);text-align:right}
+
+/* faq */
+.faq{margin-top:34px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 36px 20px 0;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:var(--gold);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mute);padding:0 0 22px;font-size:15.5px;max-width:720px}
+
+/* form */
+.form-card{border:1px solid var(--line2);border-radius:32px;background:var(--card);padding:28px 20px;margin-top:34px}
+form{display:grid;gap:16px}
+.row2{display:grid;gap:16px}
+label{display:grid;gap:7px;font-size:14px;color:#d8d0c6}
+label .opt{color:var(--dim);font-weight:400}
+input,select,textarea{width:100%;font-family:inherit;font-size:16px;color:var(--ink);background:#090807;border:1px solid var(--line2);border-radius:14px;padding:14px 14px;outline:none;transition:border-color .2s}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.packpick{display:grid;gap:8px}
+.packpick label{display:flex;align-items:center;gap:12px;border:1px solid var(--line2);border-radius:14px;padding:14px;cursor:pointer;color:var(--ink)}
+.packpick input{width:18px;height:18px;accent-color:var(--red)}
+.packpick label:has(input:checked){border-color:var(--gold);background:rgba(231,196,141,.05)}
+.packpick .pp{margin-left:auto;color:var(--mute);font-size:14px}
+.err{color:#ff8a80;font-size:14px;min-height:20px}
+.legal{font-size:12.5px;color:var(--dim)}
+.ok{display:none;text-align:center;padding:16px 4px}
+.ok h3{font-size:30px;margin-bottom:10px}
+.ok p{color:var(--mute);margin-bottom:22px}
+.sending .btn-red{opacity:.6;pointer-events:none}
+
+footer{border-top:1px solid var(--line);padding:36px 0 120px;color:var(--dim);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+/* barra fija móvil */
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;gap:8px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sticky.hide{transform:translateY(140%)}
+.sticky .btn{flex:1;min-height:52px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.sticky .btn-wa{flex:0 0 52px;padding:0}
+
+@media (min-width:760px){
+  .wrap{padding:0 32px}
+  section{padding:120px 0}
+  .hero{padding:90px 0 110px}
+  .hero-grid{grid-template-columns:1.25fr .9fr;align-items:center}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .packs{grid-template-columns:repeat(3,1fr);align-items:stretch}
+  .need{grid-template-columns:1fr 1fr;column-gap:40px}
+  .row2{grid-template-columns:1fr 1fr}
+  .form-card{padding:44px}
+  .cd div{min-width:92px}
+  .cd b{font-size:46px}
+  .rail{margin:34px 0 0;padding:6px 0 14px}
+  .sticky{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+[hidden],[data-src=""]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">ZYX<small>Santa para negocios</small></a>
+    <a class="btn btn-red" href="#pedido">Pedir mis videos</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="mono eyebrow">Navidad · Fin de año · Enero</p>
+      <h1>Santa Claus anuncia <span class="serif it gold">tu negocio.</span></h1>
+      <p class="lead">Con tu nombre, tu oferta y tu ciudad. Tú nos das los datos, nosotros escribimos el guion. Paquetes de 3 y 5: 48 h desde que aprueban los guiones. Paquete de 10: 5 videos en 48 h y el resto en 72 h desde que aprueban los guiones, sujeto a cupo confirmado. Sin grabar nada.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#pedido">Pedir mis videos</a>
+        <a class="btn btn-ghost" href="#paquetes">Ver paquetes</a>
+      </div>
+      <div class="facts">
+        <span>Español de México</span><span>Formatos para reels, stories y WhatsApp</span><span>Primero apruebas uno</span>
+      </div>
+      <div class="deadline-mini"><span class="dot"></span><span data-cd-label>Cierre de pedidos</span> · <b data-cd-short>--</b></div>
+    </div>
+    <div>
+      <div class="phone" id="heroPhone" data-src="">
+        <!-- Para poner el demo: data-src="videos/demo.mp4" (MP4 propio, no el link firmado de HeyGen) -->
+        <div class="ph-empty">
+          <div class="ph-top mono"><span>9:16</span><span>0:24</span></div>
+          <svg class="ph-santa" viewBox="0 0 120 120" aria-hidden="true">
+            <path d="M28 52c4-26 26-38 48-30 12 4 18 14 20 24l-8 2c-6-10-18-14-30-12-14 2-22 8-24 16z" fill="#c8352b"/>
+            <circle cx="98" cy="48" r="7" fill="#f6f1ea"/>
+            <rect x="24" y="50" width="70" height="12" rx="6" fill="#f6f1ea"/>
+            <circle cx="59" cy="76" r="16" fill="#e9c2a6"/>
+            <path d="M33 78c2 22 14 34 26 34s24-12 26-34c-6 6-14 8-26 8s-20-2-26-8z" fill="#f6f1ea"/>
+            <circle cx="53" cy="74" r="2" fill="#2a1c16"/><circle cx="65" cy="74" r="2" fill="#2a1c16"/>
+          </svg>
+          <div class="ph-cap">"¡Jo, jo, jo! Este año los regalos de <b>{tu negocio}</b> llegan con <b>{tu oferta}</b>."</div>
+        </div>
+        <span class="ph-tag">[Aquí va el video demo]</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EJEMPLOS -->
+<section id="ejemplos" style="padding-top:0">
+  <div class="wrap">
+    <p class="mono eyebrow">Así se ve</p>
+    <h2>Un Santa que dice <span class="serif it gold">tu nombre.</span></h2>
+    <p class="lead">No es el Santa genérico de todos los stories. Habla de tu negocio, de tu oferta y de tu ciudad.</p>
+    <div class="rail" id="rail">
+      <!-- Cada tarjeta: data-src="videos/ejemplo-x.mp4". Sin data-src muestra el marcador. -->
+      <article class="vf" data-src=""><span class="mono g">Inmobiliaria</span><div><p>"Empieza el año en tu casa nueva. Agenda tu visita en {negocio}."</p><p class="ph">[PENDIENTE: video real con OK del cliente]</p></div></article>
+      <article class="vf" data-src=""><span class="mono g">Restaurante</span><div><p>"Reserva tu cena de Nochebuena antes del 22. Jo, jo, jo."</p><p class="ph">[PENDIENTE: ejemplo]</p></div></article>
+      <article class="vf" data-src=""><span class="mono g">Juguetería</span><div><p>"¿Se te hizo tarde? En {negocio} te ayudo con los regalos."</p><p class="ph">[PENDIENTE: ejemplo]</p></div></article>
+      <article class="vf" data-src=""><span class="mono g">Clínica</span><div><p>"Regala una sonrisa: certificados de regalo en {negocio}."</p><p class="ph">[PENDIENTE: ejemplo]</p></div></article>
+      <article class="vf" data-src=""><span class="mono g">Gimnasio</span><div><p>"Mi propósito de enero: que entrenes en {negocio}."</p><p class="ph">[PENDIENTE: ejemplo]</p></div></article>
+    </div>
+    <p class="note">Santa está hecho con inteligencia artificial. La voz, el guion y la edición son personalizados para tu negocio.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <p class="mono eyebrow">Cómo funciona</p>
+    <h2>Tres pasos. <span class="serif it gold">Cero grabaciones.</span></h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Pides y nos cuentas</h3><p>Llenas el formulario en 1 minuto. Por WhatsApp te pedimos tu logo, tu oferta y tus datos.</p></div>
+      <div class="step"><div class="n">2</div><h3>Apruebas guiones y el primer video</h3><p>Escribimos lo que dirá Santa en tu giro. Pagas el paquete al confirmar. Si el primer video no te convence después de las revisiones incluidas, te devolvemos el 100% y no producimos el resto.</p></div>
+      <div class="step"><div class="n">3</div><h3>Recibes y publicas</h3><p>Te llegan por WhatsApp y Drive, en los formatos de cada red y con el texto para publicar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAQUETES -->
+<section id="paquetes">
+  <div class="wrap">
+    <p class="mono eyebrow">Paquetes</p>
+    <h2>Elige cuántos <span class="serif it gold">videos.</span></h2>
+    <p class="lead">Todos llevan guion escrito por nosotros, voz en español de México, subtítulos, música navideña libre de derechos y tu logo al cierre.</p>
+    <div class="packs">
+      <article class="pack" data-pack="3">
+        <h3>Chimenea</h3><p class="qty">3 videos de 20 a 40 s</p>
+        <div class="pricebox" data-price="0" data-per="0"></div>
+        <ul>
+          <li>Formato 9:16 para reels, stories, TikTok y estados</li>
+          <li>1 revisión por video</li>
+          <li>Entrega en 48 h desde que apruebas guiones</li>
+          <li>Bono: texto listo para publicar cada video</li>
+        </ul>
+        <a class="btn btn-ghost" href="#pedido" data-choose="3">Quiero 3</a>
+      </article>
+      <article class="pack hot" data-pack="5">
+        <span class="badge mono">Recomendado</span>
+        <h3>Trineo</h3><p class="qty">5 videos de 20 a 40 s</p>
+        <div class="pricebox" data-price="0" data-per="0"></div>
+        <ul>
+          <li>Formatos 9:16 y 1:1 (feed)</li>
+          <li>2 revisiones por video</li>
+          <li>Entrega en 48 h desde que apruebas guiones</li>
+          <li>Bono: texto para publicar cada video</li>
+          <li>Bono: corte de 10-15 s para stories y estados</li>
+        </ul>
+        <a class="btn btn-red" href="#pedido" data-choose="5">Quiero 5</a>
+      </article>
+      <article class="pack" data-pack="10">
+        <h3>Taller</h3><p class="qty">10 videos de 20 a 40 s</p>
+        <div class="pricebox" data-price="0" data-per="0"></div>
+        <ul>
+          <li>Formatos 9:16, 1:1 y 16:9 (pantallas y YouTube)</li>
+          <li>2 revisiones por video · subtítulos en archivo .srt</li>
+          <li>Calendario de qué publicar cada día</li>
+          <li>5 videos en 48 h y el resto en 72 h desde que aprueban los guiones, sujeto a cupo confirmado</li>
+          <li>Bonos: texto, cortes para stories y mensaje de difusión para tu lista de WhatsApp</li>
+        </ul>
+        <a class="btn btn-ghost" href="#pedido" data-choose="10">Quiero 10</a>
+      </article>
+    </div>
+    <div class="guar">
+      <b>Pagas al confirmar; primero apruebas un video.</b>
+      <span class="mute">Pagas el paquete al confirmar. Si el primer video no te convence después de las revisiones incluidas, te devolvemos el 100% y no producimos el resto. Y si entregamos después de la fecha que te confirmamos por escrito, te devolvemos la mitad.</span>
+    </div>
+  </div>
+</section>
+
+<!-- QUE NECESITAMOS -->
+<section id="necesitamos">
+  <div class="wrap">
+    <p class="mono eyebrow">Qué necesitamos de ti</p>
+    <h2>Cinco cosas. <span class="serif it gold">Nada más.</span></h2>
+    <div class="need">
+      <div><span class="mono k">01</span><p><b>Tu logo</b>En PNG o una foto clara de tu letrero.</p></div>
+      <div><span class="mono k">02</span><p><b>Tu oferta de temporada</b>Qué vendes, a qué precio o con qué promoción, y hasta cuándo.</p></div>
+      <div><span class="mono k">03</span><p><b>Cómo te contactan</b>WhatsApp, dirección, página o redes. Lo que quieras que Santa diga al final.</p></div>
+      <div><span class="mono k">04</span><p><b>Cómo se pronuncia tu negocio</b>Si tiene un nombre en inglés o difícil, mándanos un audio de 5 segundos.</p></div>
+      <div><span class="mono k">05</span><p><b>Una idea, si la tienes</b>Algo que quieras que diga Santa. Si no, nosotros la escribimos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FECHA LIMITE -->
+<section id="fecha" style="padding-top:0">
+  <div class="wrap">
+    <div class="cd-box">
+      <p class="mono gold" data-cd-label>Cierre de pedidos</p>
+      <h2 style="margin-top:12px;font-size:clamp(28px,5vw,44px)" data-cd-title>Pide antes del cierre</h2>
+      <div class="cd" aria-live="polite">
+        <div><b data-u="d">00</b><span class="mono">Días</span></div>
+        <div><b data-u="h">00</b><span class="mono">Horas</span></div>
+        <div><b data-u="m">00</b><span class="mono">Min</span></div>
+        <div><b data-u="s">00</b><span class="mono">Seg</span></div>
+      </div>
+      <p class="mute" data-cd-sub>Cupo diario por confirmar (máx. 17 al día con una persona). El paquete de 10 para Navidad requiere aprobar los guiones a más tardar el 20-dic a las 22:00 (hora del centro de México). Cuando se llena un día, la siguiente entrega se recorre y te lo decimos antes de cobrar.</p>
+      <div class="tandas" id="tandas"></div>
+      <a class="btn btn-red" href="#pedido" style="margin-top:26px">Apartar mi lugar</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <p class="mono eyebrow">Preguntas</p>
+    <h2>Lo que nos <span class="serif it gold">preguntan.</span></h2>
+    <div class="faq">
+      <details><summary>¿Santa es una persona real?</summary><p>No. Es un Santa hecho con inteligencia artificial, con voz en español de México. Lo decimos claro porque tus clientes merecen saberlo y porque se ve y suena muy bien.</p></details>
+      <details><summary>¿Qué pasa si no me gusta?</summary><p>Pagas el paquete al confirmar. Si el primer video no te convence después de las revisiones incluidas, te devolvemos el 100% y no producimos el resto.</p></details>
+      <details><summary>¿En cuánto tiempo los recibo?</summary><p>Paquetes de 3 y 5: 48 h desde que aprueban los guiones. Paquete de 10: 5 videos en 48 h y el resto en 72 h desde que aprueban los guiones, sujeto a cupo confirmado. La fecha exacta te la confirmamos por escrito al hacer tu pedido.</p></details>
+      <details><summary>¿Ya es tarde para Navidad?</summary><p>El paquete de 10 para Navidad requiere aprobar los guiones a más tardar el 20-dic a las 22:00 (hora del centro de México). Confirmamos disponibilidad y fecha de entrega antes de cobrar. También tenemos tandas de fin de año, Reyes y enero.</p></details>
+      <details><summary>¿Dónde los puedo publicar?</summary><p>En Instagram, Facebook, TikTok, estados de WhatsApp, tu página o pantallas de tu local. Son tuyos para usarlos en tus redes y anuncios.</p></details>
+      <details><summary>¿Santa puede decir precios y promociones?</summary><p>Sí. Dice tu oferta tal como nos la mandes. No hacemos promesas que tu negocio no pueda cumplir ni afirmaciones de salud o de ganancias.</p></details>
+      <details><summary>¿Lo pueden subir como anuncio en Meta por mí?</summary><p>Sí, como servicio aparte. Te lo ofrecemos al entregar tus videos.</p></details>
+      <details><summary>¿Cómo pago?</summary><p>Por link de pago o transferencia, después de que te confirmemos por WhatsApp la fecha de entrega.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- PEDIDO -->
+<section id="pedido" style="padding-top:0">
+  <div class="wrap">
+    <p class="mono eyebrow">Pedido</p>
+    <h2>Pide tus videos <span class="serif it gold">de Santa.</span></h2>
+    <p class="lead">Te escribimos por WhatsApp para confirmar fecha y pago. Tarda 1 minuto.</p>
+    <div class="form-card">
+      <form id="orderForm" novalidate>
+        <div class="row2">
+          <label>Nombre de tu negocio<input name="negocio" autocomplete="organization" required maxlength="120"></label>
+          <label>Tu nombre<input name="nombre" autocomplete="name" required maxlength="80"></label>
+        </div>
+        <label>Giro
+          <select name="giro" required>
+            <option value="">Elige uno</option>
+            <option>Restaurante o cafetería</option><option>Tienda o boutique</option><option>Juguetería</option>
+            <option>Clínica o consultorio</option><option>Spa o estética</option><option>Inmobiliaria</option>
+            <option>Gimnasio</option><option>Escuela o academia</option><option>Tienda en línea</option><option>Otro</option>
+          </select>
+        </label>
+        <div><p style="font-size:14px;color:#d8d0c6;margin-bottom:7px">Paquete</p>
+          <div class="packpick">
+            <label><input type="radio" name="paquete" value="3"> Chimenea · 3 videos <span class="pp" data-pp="3"></span></label>
+            <label><input type="radio" name="paquete" value="5" checked> Trineo · 5 videos <span class="pp" data-pp="5"></span></label>
+            <label><input type="radio" name="paquete" value="10"> Taller · 10 videos <span class="pp" data-pp="10"></span></label>
+          </div>
+        </div>
+        <div class="row2">
+          <label>WhatsApp<input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="10 dígitos" required maxlength="20"></label>
+          <label>Correo<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        </div>
+        <div class="row2">
+          <label>Página o redes <span class="opt">(opcional)</span><input name="web" placeholder="@tunegocio o tunegocio.mx" maxlength="160"></label>
+          <label>¿Para cuándo los quieres publicar?<input name="fecha" type="date"></label>
+        </div>
+        <label>¿Qué quieres que diga Santa?<textarea name="mensaje" maxlength="1200" placeholder="Ej.: Que tenemos 20% en cenas de Nochebuena hasta el 23, que se reserva por WhatsApp y estamos en Juriquilla." required></textarea></label>
+        <input type="text" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <p class="err" id="formErr" role="alert"></p>
+        <button class="btn btn-red" type="submit" id="submitBtn">Enviar pedido</button>
+        <p class="legal">Usamos tus datos solo para hacer y entregar tu pedido. No pagas nada en este paso. <a href="https://zyx.mx/politicas/">Aviso de privacidad</a>.</p>
+      </form>
+      <div class="ok" id="okBox">
+        <p class="mono gold">Pedido recibido</p>
+        <h3>¡Jo, jo, jo! Ya lo tenemos.</h3>
+        <p>Te escribimos por WhatsApp para confirmar tu fecha de entrega y el pago. Si quieres ir más rápido, mándanos tu logo de una vez.</p>
+        <a class="btn btn-wa" id="okWa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ZYX · Querétaro, México</span>
+    <span>WhatsApp +52 442 145 4972</span>
+    <span>Santa hecho con inteligencia artificial</span>
+  </div>
+</footer>
+
+<div class="sticky hide" id="sticky">
+  <a class="btn btn-red" href="#pedido">Pedir mis videos</a>
+  <a class="btn btn-wa" id="stickyWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>
+  </a>
+</div>
+
+<script>
+/* [PENDIENTE DIEGO: dominio de Santa e IVA. No cambiar precios ni elegir dominio.] */
+/* ===== Configuración ===== */
+const MOSTRAR_PRECIOS = false;               // true = muestra precios (solo fuera de zyx.mx)
+const ENDPOINT = 'https://zyx-motor.claudemaxxing.workers.dev/santa';
+const WHATSAPP = '524421454972';
+const TIMEOUT_MS = 9000;
+// Cierres en hora del centro de México (UTC-6, sin horario de verano)
+const TANDAS = [
+  {id:'navidad', nombre:'Navidad',          cierre:'2026-12-21T23:59:59-06:00', entrega:'mié 23 de diciembre'},
+  {id:'finanio', nombre:'Fin de año',       cierre:'2026-12-28T23:59:59-06:00', entrega:'mié 30 de diciembre'},
+  {id:'reyes',   nombre:'Reyes',            cierre:'2027-01-03T23:59:59-06:00', entrega:'mar 5 de enero'},
+  {id:'enero',   nombre:'Cuesta de enero',  cierre:'2027-01-12T23:59:59-06:00', entrega:'jue 14 de enero'}
+];
+const PAQUETES = {'3':{nombre:'Chimenea · 3 videos',precio:0},'5':{nombre:'Trineo · 5 videos',precio:0},'10':{nombre:'Taller · 10 videos',precio:0}};
+
+/* ===== Utilidades ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const money = n => '$' + Number(n).toLocaleString('es-MX');
+const waLink = text => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
+
+/* ===== Precios (mostrar u ocultar) ===== */
+function renderPrices() {
+  $$('.pricebox').forEach(box => {
+    const price = box.dataset.price, per = box.dataset.per;
+    box.innerHTML = MOSTRAR_PRECIOS
+      ? `<p class="price">${money(price)} <small>MXN</small></p><p class="per">${money(per)} por video</p>`
+      : `<p class="price-q">Cotiza por WhatsApp</p><p class="per">Te respondemos el mismo día</p>`;
+  });
+  $$('[data-pp]').forEach(el => { el.textContent = MOSTRAR_PRECIOS ? money(PAQUETES[el.dataset.pp].precio) : ''; });
+}
+
+/* ===== Cuenta regresiva real ===== */
+function currentTanda(now) {
+  return TANDAS.find(t => new Date(t.cierre).getTime() > now) || null;
+}
+function renderTandas(now) {
+  const active = currentTanda(now);
+  $('#tandas').innerHTML = TANDAS.map(t => {
+    const closed = new Date(t.cierre).getTime() <= now;
+    const cls = closed ? 'off' : (active && t.id === active.id ? 'on' : '');
+    const cierre = new Date(t.cierre).toLocaleDateString('es-MX', {weekday:'short', day:'numeric', month:'short', timeZone:'America/Mexico_City'});
+    return `<div class="tanda ${cls}"><span><b>${t.nombre}</b></span><span class="when">Recepción hasta el ${cierre} · entrega según aprobación y cupo confirmado</span></div>`;
+  }).join('');
+}
+function tick() {
+  const now = Date.now();
+  const t = currentTanda(now);
+  const pad = n => String(n).padStart(2, '0');
+  if (!t) {
+    $$('[data-cd-label]').forEach(e => e.textContent = 'Temporada cerrada');
+    $$('[data-cd-short]').forEach(e => e.textContent = 'escríbenos');
+    const title = $('[data-cd-title]'); if (title) title.textContent = 'La temporada cerró. Escríbenos para la próxima.';
+    $$('[data-u]').forEach(e => e.textContent = '00');
+    return false;
+  }
+  const diff = new Date(t.cierre).getTime() - now;
+  const d = Math.floor(diff / 864e5), h = Math.floor(diff / 36e5) % 24, m = Math.floor(diff / 6e4) % 60, s = Math.floor(diff / 1e3) % 60;
+  $('[data-u="d"]').textContent = pad(d); $('[data-u="h"]').textContent = pad(h);
+  $('[data-u="m"]').textContent = pad(m); $('[data-u="s"]').textContent = pad(s);
+  $$('[data-cd-label]').forEach(e => e.textContent = 'Cierre de pedidos · ' + t.nombre);
+  $$('[data-cd-short]').forEach(e => e.textContent = d > 0 ? `${d} d ${pad(h)} h` : `${pad(h)}:${pad(m)}:${pad(s)}`);
+  $('[data-cd-title]').textContent = `Consulta disponibilidad; la entrega corre desde los guiones aprobados.`;
+  return true;
+}
+let lastTanda = null;
+function loop() {
+  const t = currentTanda(Date.now());
+  if (!t || !lastTanda || t.id !== lastTanda) { renderTandas(Date.now()); lastTanda = t && t.id; }
+  if (tick()) setTimeout(loop, 1000);
+}
+
+/* ===== Videos (solo si hay data-src) ===== */
+function mountVideos() {
+  $$('[data-src]').forEach(el => {
+    const src = (el.dataset.src || '').trim();
+    el.hidden = !src;
+    if (!src) return;
+    const v = document.createElement('video');
+    Object.assign(v, {src, muted:true, loop:true, playsInline:true, autoplay:true, preload:'metadata', controls:false});
+    v.setAttribute('playsinline', '');
+    v.addEventListener('click', () => { v.muted = !v.muted; });
+    el.prepend(v);
+    const ph = el.querySelector('.ph-empty'); if (ph) ph.remove();
+  });
+}
+
+/* ===== Formulario ===== */
+function todayLocal() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+const deliveryDate = $('[name="fecha"]');
+deliveryDate.min = todayLocal();
+deliveryDate.addEventListener('focus', () => { deliveryDate.min = todayLocal(); });
+
+function readForm(form) {
+  const f = new FormData(form);
+  const val = k => String(f.get(k) || '').trim();
+  return {
+    contacto: {nombre: val('nombre'), email: val('email'), telefono: val('telefono').replace(/[^\d+]/g, ''), negocio: val('negocio'), web: val('web')},
+    pedido: {paquete: val('paquete'), giro: val('giro'), mensaje: val('mensaje'), fecha: val('fecha')},
+    empresa_web_hp: val('sitio'),
+    origen: 'santa-landing' + (location.search ? ' ' + location.search : '')
+  };
+}
+function validate(d) {
+  if (!d.contacto.negocio) return 'Escribe el nombre de tu negocio.';
+  if (d.contacto.nombre.length < 2) return 'Escribe tu nombre.';
+  if (d.pedido.fecha && d.pedido.fecha < todayLocal()) return 'Elige hoy o una fecha futura.';
+  if (!d.pedido.giro) return 'Elige tu giro.';
+  if (!PAQUETES[d.pedido.paquete]) return 'Elige un paquete.';
+  if (!/^(?:\+52)?\d{10}$/.test(d.contacto.telefono)) return 'Revisa tu WhatsApp: necesitamos 10 dígitos.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.contacto.email)) return 'Revisa tu correo.';
+  if (d.pedido.mensaje.length < 5) return 'Cuéntanos qué quieres que diga Santa.';
+  return '';
+}
+function waText(d) {
+  const p = PAQUETES[d.pedido.paquete];
+  return [
+    'Hola, quiero mis videos de Santa.',
+    `Negocio: ${d.contacto.negocio} (${d.pedido.giro})`,
+    `Nombre: ${d.contacto.nombre}`,
+    `Paquete: ${p ? p.nombre : d.pedido.paquete}`,
+    `Correo: ${d.contacto.email}`,
+    d.contacto.web ? `Web/redes: ${d.contacto.web}` : '',
+    d.pedido.fecha ? `Para publicar el: ${d.pedido.fecha}` : '',
+    `Que diga Santa: ${d.pedido.mensaje}`
+  ].filter(Boolean).join('\n');
+}
+async function send(d) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  try {
+    const res = await fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({...d, pedido:{...d.pedido, paquete:d.pedido.paquete + ' videos'}}), signal:ctrl.signal});
+    const result = await res.json();
+    if (!res.ok || result.ok !== true) throw new Error('No se confirmó el pedido');
+    return true;
+  } finally { clearTimeout(timer); }
+}
+function showOk(d) {
+  $('#okWa').href = waLink(waText(d));
+  $('#orderForm').style.display = 'none';
+  $('#okBox').style.display = 'block';
+  $('#pedido').scrollIntoView({behavior:'smooth', block:'start'});
+}
+function initForm() {
+  const form = $('#orderForm'), err = $('#formErr'), btn = $('#submitBtn');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (btn.disabled) return;
+    const d = readForm(form);
+    if (new FormData(form).get('sitio')) { showOk(d); return; } // honeypot anti-bots
+    const problem = validate(d);
+    err.textContent = problem;
+    if (problem) return;
+    btn.disabled = true; form.classList.add('sending'); btn.textContent = 'Enviando…';
+    try {
+      await send(d);
+      showOk(d);
+    } catch (error) {
+      err.textContent = 'No pudimos confirmar el pedido. Envíalo por WhatsApp para que lo recibamos.';
+      let fallback = $('#errorWa');
+      if (!fallback) { fallback = document.createElement('a'); fallback.id = 'errorWa'; fallback.className = 'btn btn-wa'; fallback.target = '_blank'; fallback.rel = 'noopener'; fallback.textContent = 'Enviar pedido por WhatsApp'; err.after(fallback); }
+      fallback.href = waLink(waText(d));
+    } finally {
+      btn.disabled = false; form.classList.remove('sending'); btn.textContent = 'Enviar pedido';
+    }
+  });
+  $$('[data-choose]').forEach(a => a.addEventListener('click', () => {
+    const r = form.querySelector(`input[name="paquete"][value="${a.dataset.choose}"]`); if (r) r.checked = true;
+  }));
+}
+
+/* ===== Barra fija móvil ===== */
+function initSticky() {
+  const bar = $('#sticky'), hero = $('.hero'), pedido = $('#pedido');
+  $('#stickyWa').href = waLink('Hola, quiero información de los videos de Santa para mi negocio.');
+  if (!('IntersectionObserver' in window)) { bar.classList.remove('hide'); return; }
+  let heroVisible = true, formVisible = false;
+  const update = () => bar.classList.toggle('hide', heroVisible || formVisible);
+  new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; update(); }).observe(hero);
+  new IntersectionObserver(([e]) => { formVisible = e.isIntersecting; update(); }).observe(pedido);
+}
+
+renderPrices();
+mountVideos();
+loop();
+initForm();
+initSticky();
+</script>
+</body>
+</html>
