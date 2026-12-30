@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZYX Contigo · Tu sistema de clientes, construido contigo y con Claude</title>
+<meta name="description" content="En 8 semanas construimos contigo, 1 a 1, tu oferta, landing, VSL, anuncios y seguimiento. Todo con Claude y desde tu computadora. Al final es tuyo y lo sabes operar.">
+<meta name="theme-color" content="#000000">
+<!-- Página sin publicar: quitar este noindex el día del lanzamiento y agregar canonical, og:url y og:image. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="ZYX">
+<meta property="og:title" content="ZYX Contigo · Aprende a dirigir una sola herramienta">
+<meta property="og:description" content="Tu sistema para conseguir clientes, construido contigo en 8 semanas. Aplica a una sesión de construcción en vivo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='25' text-anchor='middle' fill='white'%3EZYX%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--cy:#22d3ee;--ink:#fff;--soft:#d4d4d4;--mut:#a3a3a3;--dim:#8a8a8a;--line:#1a1a1a;--line2:#2a2a2a;--tile:#0a0a0a;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#000;color:var(--ink);font:400 16px/1.55 'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:#fff;color:#000}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-weight:500}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 32px}
+.mono{font:400 11.5px/1.5 'Geist Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+.it{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-style:italic;letter-spacing:-.02em}
+.cy{color:var(--cy)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;top:-100px;left:16px;z-index:60;background:#fff;color:#000;padding:14px 20px;border-radius:999px}.skip:focus{top:14px}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid transparent;font-weight:500;font-size:15px;transition:transform .25s var(--ease),background .25s,border-color .25s;text-align:center}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+.btn-w{background:#fff;color:#000}.btn-w:hover{background:#e5e5e5}
+.btn-g{border-color:var(--line2);background:transparent;color:#fff}.btn-g:hover{border-color:#fff}
+.btn svg{flex:none;transition:transform .3s var(--ease)}.btn:hover svg{transform:translate(3px,-3px)}
+.big{min-height:56px;padding:0 30px}
+
+/* Nav */
+.top{position:sticky;top:14px;z-index:20;padding:0 16px}
+.pill{position:relative;max-width:1120px;height:60px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 8px 0 20px;border-radius:999px;background:rgba(12,12,12,.78);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid #1f1f1f}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;font-size:20px;letter-spacing:-.045em}
+.dots{display:grid;grid-template-columns:repeat(4,4px);gap:2px}.dots i{width:4px;height:4px;border-radius:50%;background:var(--d)}
+.links{display:flex;gap:2px}
+.links a{color:var(--mut);font-size:13.5px;padding:11px 12px;border-radius:999px;transition:background .2s,color .2s}.links a:hover{color:#fff;background:#1a1a1a}
+.right{display:flex;gap:8px;align-items:center}
+.pill .btn{min-height:44px;padding:0 18px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:transparent;place-items:center}
+.burger span{display:block;width:16px;height:1.5px;background:currentColor;transition:transform .3s}.burger span+span{margin-top:5px}
+.burger[aria-expanded=true] span{transform:translateY(3.25px) rotate(45deg)}.burger[aria-expanded=true] span+span{transform:translateY(-3.25px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;margin-top:-60px;padding:128px 0 72px}
+.grid-bg{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#262626 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 30%,transparent 75%)}
+.hero .wrap{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;border:1px solid #22d3ee44;background:#04161a;font-size:13.5px;color:var(--soft)}
+.tag b{font:500 10.5px/1.5 'Geist Mono',monospace;letter-spacing:.09em;text-transform:uppercase;background:var(--cy);color:#001014;border-radius:999px;padding:3px 9px}
+h1{margin-top:34px;font-size:clamp(28px,8.97vw,118px);line-height:.94;letter-spacing:-.06em}
+h1 span{display:block}h1 .it{color:var(--cy);letter-spacing:-.025em;font-size:1.04em}
+.sub{margin-top:36px;max-width:670px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;color:var(--mut)}.sub b{font-weight:400;color:#fff}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
+.micro{margin-top:20px;font-size:14px;color:var(--dim)}
+.rail{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:56px;max-width:980px}
+.rail li{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid #1f1f1f;border-radius:999px;color:var(--mut);font-size:13px}
+.rail i{width:7px;height:7px;border-radius:50%;background:var(--d)}
+.up{animation:up 1s var(--ease) both;animation-delay:calc(var(--n,0)*.08s)}
+/* Sin opacidad: el titular se lee aunque la animación tarde. */
+@keyframes up{from{transform:translateY(28px)}to{transform:none}}
+.js .rv{opacity:0;transform:translateY(32px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.js .rv.in{opacity:1;transform:none}
+
+/* Secciones */
+.sec{position:relative;padding:136px 0 0}
+.h2{font-size:clamp(38px,5.6vw,84px);line-height:.97;letter-spacing:-.05em;text-wrap:balance;max-width:17ch}
+.lede{max-width:600px;color:var(--mut);font-size:clamp(16px,1.5vw,19px);line-height:1.6}
+.head{display:flex;flex-wrap:wrap;gap:28px 48px;justify-content:space-between;align-items:flex-end}
+.head .h2{flex:999 1 560px}.head .lede{flex:1 1 320px;max-width:440px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:solid var(--line);border-width:1px 0}
+.stats>div{padding:40px 28px;border-left:1px solid var(--line)}.stats>div:first-child{border:0;padding-left:0}
+.stats dd{font-size:clamp(52px,6vw,84px);font-weight:500;letter-spacing:-.06em;line-height:1;font-variant-numeric:tabular-nums}
+.stats dt{margin-top:14px;color:var(--mut);font-size:14.5px}.stats>div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+
+/* Video */
+.video{aspect-ratio:16/9;max-width:1010px;margin:auto;border:1px solid var(--line2);border-radius:28px;overflow:hidden;background:var(--tile)}.video iframe{width:100%;height:100%;border:0}
+
+/* Demo */
+.glow:before{content:'';-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 72%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 72%,transparent);position:absolute;inset:0;pointer-events:none;background:radial-gradient(50% 40% at 18% 34%,rgba(34,211,238,.13),transparent 70%),radial-gradient(40% 40% at 90% 75%,rgba(34,211,238,.06),transparent 70%)}
+.glow .wrap{position:relative}
+.tabs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:56px 0 18px}
+.tabs p{margin-right:8px;color:var(--mut);font-size:15px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line2);background:#050505;color:var(--soft);font-weight:500;font-size:14px;transition:border-color .2s,background .2s,color .2s}
+.tab:hover{border-color:#666;color:#fff}.tab[aria-pressed=true]{background:var(--cy);border-color:var(--cy);color:#001014}
+.win{border:1px solid var(--line2);border-radius:28px;background:#070707;overflow:hidden;box-shadow:0 40px 120px -30px rgba(34,211,238,.22)}
+.win-top{display:flex;align-items:center;gap:14px;min-height:54px;padding:10px 20px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--mut)}
+.win-top .lights{display:flex;gap:7px}.win-top .lights i{width:10px;height:10px;border-radius:50%;background:#2a2a2a}
+.win-top span:last-child{margin-left:auto;color:var(--cy)}
+.win-in{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+.talk{display:flex;flex-direction:column;gap:22px;padding:28px;border-right:1px solid var(--line)}
+.ask{align-self:flex-end;max-width:94%;padding:14px 18px;border-radius:20px 20px 6px 20px;background:#1c1c1c;font-size:15.5px;line-height:1.5}
+.ask .rest{color:transparent}
+.steps{display:grid;gap:12px;font-size:14.5px;color:var(--soft)}
+.steps li{display:flex;gap:12px;align-items:center;transition:opacity .35s}
+.steps li:before{content:'✓';flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-size:11px;background:#0a2a31;color:var(--cy)}
+.run .steps li{opacity:.28}.run .steps li:before{content:'';background:#1a1a1a}
+.run .steps li.ok{opacity:1}.run .steps li.ok:before{content:'✓';background:#0a2a31}
+.say{font-size:15.5px;color:var(--soft)}
+.run .say,.run .out>article{opacity:0;transform:translateY(12px)}
+.say,.out>article{transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.run .say.ok,.run .out>article.ok{opacity:1;transform:none}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
+.tools .btn{min-height:44px;padding:0 18px;font-size:14px}
+.out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:20px;background:#040404;align-content:start}
+.out article{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#0c0c0c}
+.out .o-land{grid-column:1/-1}
+.o-lab{display:flex;justify-content:space-between;gap:10px;padding:11px 16px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+.o-land>div:last-child{padding:34px 24px 32px;text-align:center;min-height:226px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f4f1ea;color:#141414}
+.o-land h3{font-size:clamp(25px,2.7vw,36px);line-height:1.04;letter-spacing:-.04em;max-width:17ch;text-wrap:balance}
+.o-land p{margin-top:12px;font-size:14.5px;color:#4a4740;max-width:42ch}
+.fake{display:inline-block;margin-top:18px;padding:9px 18px;border-radius:999px;background:#141414;color:#fff;font-size:13px;font-weight:500}
+.o-ad .b{padding:16px}.o-ad .who{display:flex;gap:10px;align-items:center;font-size:13px;line-height:1.3}.o-ad .who i{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#4f8ef7,#22d3ee)}
+.o-ad small{display:block;color:var(--dim);font-size:12px}
+.o-ad p{margin-top:12px;font-size:14px;line-height:1.5;color:var(--soft)}
+.o-ad .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 16px;background:#151515;font-size:12.5px;color:var(--mut)}.o-ad .bar b{font-weight:500;color:#fff;background:#2a2a2a;border-radius:8px;padding:6px 11px}
+.o-wa{display:flex;flex-direction:column}.o-wa .b{flex:1;padding:16px;background:#0b141a}
+.bub{padding:10px 13px 7px;border-radius:14px 4px 14px 14px;background:#005c4b;color:#e9edef;font-size:14px;line-height:1.46}.bub small{display:block;text-align:right;font-size:11px;color:#b9d6cf;margin-top:3px}
+.note{margin-top:18px;color:var(--mut);font-size:14px;max-width:760px}
+
+/* Cadena */
+.chain{margin-top:64px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.chain .lede+.lede{margin-top:20px}
+.want{margin-top:36px;font-size:clamp(28px,2.9vw,40px);line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+.rel li{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}.rel li:last-child{border-bottom:1px solid var(--line)}
+.rel h3{font-size:19px;letter-spacing:-.025em}
+.rel p{justify-self:start;padding:11px 16px;border-radius:4px 16px 16px 16px;background:#171717;color:var(--soft);font-size:15px}
+.rel li:nth-child(even) p{justify-self:end}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:64px}
+.tile{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:28px;background:var(--tile);padding:32px;overflow:hidden;transition:border-color .3s}.tile:hover{border-color:#3a3a3a}
+.s3{grid-column:span 3}.s6{grid-column:span 6}
+.tile h3{font-size:clamp(25px,2.4vw,32px);letter-spacing:-.035em;line-height:1.1}.tile>p{margin-top:12px;color:var(--mut);max-width:520px}
+.files{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:36px}
+.files li{padding:18px 18px 22px;border:1px solid #16363d;border-radius:18px;background:#061114}
+.files b{display:block;font-weight:500;font-size:17px;letter-spacing:-.02em;margin-top:26px}.files span{display:block;margin-top:6px;color:var(--mut);font-size:14px;line-height:1.45}
+.files svg{color:var(--cy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:36px}
+.chips li{padding:9px 15px;border:1px solid var(--line2);border-radius:999px;font-size:14px;color:var(--soft)}
+.conn{margin-top:auto;padding-top:30px}.conn li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--line);font-size:15px}.conn span{color:var(--mut);text-align:right}
+.loop{flex-direction:row;padding:0}.loop>div{flex:1;padding:30px 32px;border-left:1px solid var(--line)}.loop>div:first-child{border:0}
+.loop h3{font-size:24px}.loop h3 .it{color:var(--cy);font-size:1.16em}.loop p{margin-top:8px;color:var(--mut)}
+
+/* Semanas: los 8 puntos del logo son las 8 semanas */
+.weeks{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.stick{position:sticky;top:112px}
+.eight{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:min(100%,340px);margin-top:52px}
+.eight i{aspect-ratio:1;border-radius:50%;background:#161616;display:grid;place-items:center;font:italic 400 26px/1 'Instrument Serif',serif;color:#8a8a8a;transition:background .45s,color .45s,transform .45s var(--ease)}
+.eight i.on{background:var(--d);color:#000}
+.wk{padding:36px 0;border-top:1px solid var(--line)}.wk:last-child{border-bottom:1px solid var(--line)}
+.wk .when{font:italic 400 30px/1 'Instrument Serif',serif;color:var(--cy)}
+.wk h3{margin-top:14px;font-size:clamp(25px,2.4vw,32px);letter-spacing:-.035em;line-height:1.1}
+.wk>p{margin-top:10px;color:var(--mut);max-width:520px}
+.list{display:grid;gap:9px;margin-top:20px}.list li{display:grid;grid-template-columns:18px 1fr;gap:10px;color:var(--soft);font-size:15.5px;line-height:1.5}.list li:before{content:'✓';color:var(--cy);font-size:13px;line-height:1.8}
+.list.no li:before{content:'×';color:var(--dim);font-size:17px;line-height:1.35}
+.wk.live{margin:0 -28px;padding:36px 28px;border:1px solid #1c5a66;border-radius:28px;background:#04161a}.wk.live+.wk{border-top:0}
+
+/* Tuyo */
+.own{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,6vw,96px);margin-top:56px;border-bottom:1px solid var(--line)}
+.own li{display:flex;gap:20px;justify-content:space-between;align-items:baseline;padding:22px 0;border-top:1px solid var(--line)}
+.own b{font-weight:500;font-size:clamp(20px,2vw,26px);letter-spacing:-.03em;line-height:1.2}.own span{flex:0 1 230px;text-align:right;color:var(--mut);font-size:14.5px;line-height:1.45}
+
+/* Comparación */
+.cmp{width:100%;margin-top:56px;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:15px;line-height:1.45}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:22px 20px;border-top:1px solid var(--line);font-weight:400;color:var(--mut)}
+.cmp thead td{border-top:0}.cmp thead th{border-top:0;font-size:19px;font-weight:500;letter-spacing:-.025em;color:#fff}
+.cmp tbody th{padding-left:0;color:#fff;font-weight:500}
+.cmp .us{background:#04161a;color:#fff;border-left:1px solid #1c5a66;border-right:1px solid #1c5a66}
+.cmp thead .us{border-top:1px solid #1c5a66;border-radius:24px 24px 0 0;color:var(--cy)}.cmp tbody tr:last-child .us{border-bottom:1px solid #1c5a66;border-radius:0 0 24px 24px}
+
+/* Planes */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:56px}
+.plan{display:flex;flex-direction:column;padding:40px;border:1px solid var(--line2);border-radius:28px;background:var(--tile)}
+.plan.vip{background:#04161a;border-color:#1c5a66}
+.plan h3{font-size:clamp(38px,4.4vw,60px);letter-spacing:-.05em;line-height:1}.plan h3 .it{color:var(--cy)}
+.plan .for{margin-top:16px;color:var(--mut);max-width:430px}
+.plan dl{margin:32px 0 28px;border-bottom:1px solid var(--line2)}.plan dl div{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:15px 0;border-top:1px solid var(--line2)}
+.plan dt{color:var(--mut);font-size:14.5px}.plan dd{font-size:15.5px;line-height:1.5}
+.plan .btn{margin-top:auto;align-self:flex-start}
+
+/* Garantías */
+.guar{margin-top:56px}.guar li{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:baseline;padding:34px 0;border-top:1px solid var(--line)}
+.guar .n{font:italic 400 52px/1 'Instrument Serif',serif;color:var(--cy)}.guar h3{font-size:clamp(25px,2.8vw,38px);letter-spacing:-.04em;line-height:1.08}.guar p{color:var(--mut);font-size:16.5px}
+.nop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 64px;align-items:end;margin-top:24px;padding:52px 48px;border-radius:28px;background:#fff;color:#000}
+.nop h3{font-size:clamp(32px,4.2vw,58px);line-height:1;letter-spacing:-.05em;text-wrap:balance}.nop p{color:#444;font-size:16.5px}.nop p+p{margin-top:14px}
+
+/* Encaje */
+.fit{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(36px,6vw,96px);margin-top:56px}
+.fit h3{font-size:28px;letter-spacing:-.035em}.fit .list{gap:0;margin-top:22px}.fit .list li{padding:15px 0;border-top:1px solid var(--line);font-size:16px}
+.fit a,.faq a,.res a.tx,.consent a{text-decoration:underline;text-underline-offset:3px}
+
+/* Sesión */
+.live3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:72px;position:relative}
+.live3:before{content:'';position:absolute;top:27px;left:16.6%;right:16.6%;height:1px;background:#1c5a66}
+.live3 li{padding:0 24px;text-align:center;position:relative}
+.live3 i{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 26px;border-radius:50%;border:1px solid #1c5a66;background:#000;font:italic 400 26px/1 'Instrument Serif',serif}
+.live3 h3{font-size:23px;letter-spacing:-.03em}.live3 p{margin:10px auto 0;color:var(--mut);max-width:330px}
+.center{text-align:center}.center .h2,.center .lede{margin-left:auto;margin-right:auto}.center .lede{margin-top:26px}
+
+/* Aplicación */
+.apply{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,88px);align-items:start}
+.apply .h2{font-size:clamp(38px,4.6vw,66px)}.apply .lede{margin-top:26px}
+.shell{min-width:0;min-height:520px;padding:36px;border:1px solid #1c5a66;border-radius:28px;background:#070b0c;scroll-margin-top:104px}
+.f-top{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mut)}
+.prog{height:3px;margin:16px 0 32px;border-radius:3px;background:#222;overflow:hidden}.prog span{display:block;height:100%;background:var(--cy);transform-origin:left;transition:transform .35s var(--ease)}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;width:100%;font-size:clamp(24px,2.3vw,30px);line-height:1.15;letter-spacing:-.035em;font-weight:500}legend:focus{outline:none}
+.hint{margin-top:10px;color:var(--mut);font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:58px;padding:12px 18px;border:1px solid #3a3a3a;border-radius:16px;background:#0d0d0d;text-align:left;font-size:15px;line-height:1.35;transition:border-color .2s,background .2s}
+.opt:hover,.opt[aria-pressed=true]{border-color:var(--cy);background:#062229}.opt[aria-pressed=true]:after{content:'✓';color:var(--cy)}
+.flds{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:24px}.fld{display:block;font-size:14px;color:var(--soft)}.fld.w{grid-column:1/-1}
+.fld input{display:block;width:100%;min-height:50px;margin-top:7px;padding:10px 14px;border:1px solid #6b6b6b;border-radius:14px;background:#0d0d0d;color:#fff;font-size:16px}
+.fld input[aria-invalid=true]{border-color:#ffb4b4}.fld em{display:block;min-height:0;margin-top:5px;font-style:normal;color:#ffb4b4;font-size:13.5px}
+textarea{display:block;width:100%;margin-top:22px;padding:14px 16px;border:1px solid #6b6b6b;border-radius:16px;background:#0d0d0d;color:#fff;font:inherit;line-height:1.5;resize:vertical}.fld.x{margin-top:18px}
+.consent{display:flex;gap:12px;align-items:flex-start;margin-top:20px;font-size:14px;color:var(--soft)}.consent input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--cy)}
+.msg{min-height:22px;margin-top:16px;color:#ffb4b4;font-size:14.5px}
+.acts{display:flex;justify-content:space-between;gap:12px;margin-top:8px}.acts .btn:disabled{opacity:.35;pointer-events:none}
+.res h3{font-size:clamp(28px,3vw,40px);line-height:1.08;letter-spacing:-.04em}.res h3:focus{outline:none}.res p{margin-top:16px;color:var(--soft)}.res .btn{margin-top:26px}
+.res .list{margin-top:22px}.res .rev{margin-top:28px;padding:14px 16px;border:1px dashed #555;border-radius:14px;font-size:14px;color:var(--mut)}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(36px,6vw,96px);align-items:start}
+details{border-top:1px solid var(--line2)}details:last-child{border-bottom:1px solid var(--line2)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none;font-size:19px;font-weight:500;letter-spacing:-.025em;line-height:1.3}summary::-webkit-details-marker{display:none}
+summary:after{content:'+';flex:none;font-size:24px;font-weight:400;color:var(--mut);transition:transform .25s}details[open] summary:after{transform:rotate(45deg)}
+details p{max-width:660px;padding-bottom:24px;color:var(--mut)}details p+p{margin-top:-10px}
+
+/* Cierre y pie */
+.end{padding:150px 0 40px;text-align:center}.end h2{max-width:none;margin:auto;font-size:clamp(38px,7.4vw,108px);line-height:.95;letter-spacing:-.055em}.end h2 span{display:block}
+footer{padding:96px 0 32px}
+.foot{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}.foot p{max-width:400px;margin-top:14px;color:var(--mut);font-size:15px}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px;align-content:start}.foot nav a{padding:10px 0;color:var(--soft)}.foot nav a:hover{color:#fff}
+.mega{display:flex;justify-content:center;margin-top:56px;overflow:hidden;font-weight:700;font-size:clamp(120px,30vw,440px);line-height:.8;letter-spacing:-.08em;user-select:none;padding:0 .08em .02em 0}
+.mega span{color:transparent;background:linear-gradient(180deg,#fff 0%,#f2f2f2 40%,#3a3a3a 100%);-webkit-background-clip:text;background-clip:text}
+.legal{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px}.legal p{max-width:760px}
+
+@media(max-width:1000px){
+ .plan{padding:32px 26px}.plan dl div{grid-template-columns:1fr;gap:3px}.own li{display:block}.own span{display:block;text-align:left;margin-top:5px}
+ .win-in,.chain,.weeks,.apply,.faq{grid-template-columns:minmax(0,1fr)}
+ .talk{border-right:0;border-bottom:1px solid var(--line)}
+ .stick{position:static}.eight{grid-template-columns:repeat(8,1fr);width:100%;gap:10px;margin-top:36px;max-width:560px}
+ .files{grid-template-columns:repeat(2,minmax(0,1fr))}.files li:last-child{grid-column:1/-1}
+ .cmp,.cmp tbody,.cmp tr,.cmp td,.cmp tbody th{display:block}.cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .cmp tr{padding:26px 0 20px;border-top:1px solid var(--line2)}.cmp tbody th{padding:0 0 12px;border:0;font-size:21px;letter-spacing:-.03em}
+ .cmp td{display:grid;grid-template-columns:128px 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--line)}.cmp td:before{content:attr(data-c);color:var(--dim)}
+ .cmp .us,.cmp tbody tr:last-child .us{margin:6px 0 0;padding:14px 16px;grid-template-columns:112px 1fr;border:1px solid #1c5a66;border-radius:16px}.cmp .us:before{color:var(--cy)}
+ .guar li{grid-template-columns:64px 1fr}.guar p{grid-column:2}
+ .links{display:none}.burger{display:grid;align-content:center}
+ .links.open{display:grid;position:absolute;top:70px;left:0;right:0;padding:12px;border:1px solid var(--line2);border-radius:28px;background:#0b0b0b}.links.open a{padding:14px 16px;font-size:17px;color:#fff}
+}
+@media(max-width:760px){
+ .wrap{padding:0 20px}.sec{padding-top:104px}
+ .hero{padding-bottom:56px}.rail{margin-top:44px}
+ .stats{grid-template-columns:1fr 1fr}.stats>div{padding:26px 16px}.stats>div:nth-child(odd){border-left:0;padding-left:0}.stats>div:nth-child(n+3){border-top:1px solid var(--line)}
+ .tabs{margin-top:40px}.tabs p{width:100%}
+ .talk{padding:20px}.out{grid-template-columns:minmax(0,1fr);padding:12px}
+ .rel li{grid-template-columns:1fr;gap:10px}.rel p,.rel li:nth-child(even) p{justify-self:start}
+ .s3{grid-column:span 6}.tile{padding:24px}.loop{flex-direction:column;padding:0}.loop>div{padding:22px 24px;border-left:0;border-top:1px solid var(--line)}
+ .eight{gap:7px}.eight i{font-size:20px}.wk.live{margin:0 -12px;padding:28px 16px}
+ .own,.plans,.fit,.nop{grid-template-columns:minmax(0,1fr)}.own li{display:block}.own span{display:block;text-align:left;margin-top:5px}
+ .plan{padding:28px 22px}.plan dl div{grid-template-columns:1fr;gap:3px}.plan .btn{align-self:stretch}
+ .guar li{grid-template-columns:1fr;gap:12px}.guar p{grid-column:1}.nop{padding:34px 24px}
+ .live3{grid-template-columns:1fr;gap:36px}.live3:before{display:none}.live3 li{display:grid;grid-template-columns:54px 1fr;gap:4px 18px;padding:0;text-align:left}.live3 i{margin:0;grid-row:span 2}.live3 p{margin:0}
+ .shell{padding:24px 18px}.opts,.flds{grid-template-columns:minmax(0,1fr)}.fld.w{grid-column:auto}
+ .cta .btn{width:100%}.end{padding-top:112px}
+}
+@media(max-width:380px){.pill .btn-w svg{display:none}.files{grid-template-columns:1fr}.files li:last-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="pill">
+<a class="logo" href="https://zyx.mx/" aria-label="ZYX, inicio">ZYX<span class="dots" aria-hidden="true"><i style="--d:#22d3ee"></i><i style="--d:#4f8ef7"></i><i style="--d:#a855f7"></i><i style="--d:#00c48c"></i><i style="--d:#f97316"></i><i style="--d:#e879f9"></i><i style="--d:#14b8a6"></i><i style="--d:#a3e635"></i></span></a>
+<nav class="links" id="menu" aria-label="Principal"><a href="#demo">Cómo funciona</a><a href="#semanas">Las 8 semanas</a><a href="#formas">Dos formas</a><a href="#garantias">Garantías</a><a href="#preguntas">Preguntas</a></nav>
+<div class="right"><a class="btn btn-w" href="#aplicar">Aplicar <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6"/></svg></a>
+<button type="button" class="burger" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></div>
+</div></header>
+
+<main id="contenido">
+<section class="hero"><div class="grid-bg" aria-hidden="true"></div><div class="wrap">
+<p class="tag up"><b>1 a 1</b>ZYX Contigo, para negocios de ticket alto</p>
+<h1 class="up" style="--n:1"><span>Ya no aprendas cinco</span> <span>herramientas. Aprende</span> <span class="it">a dirigir una.</span></h1>
+<p class="sub up" style="--n:2">Construimos contigo tu sistema para conseguir clientes: oferta, landing, VSL, anuncios y seguimiento. Tú lo pides en español y Claude lo produce en tu computadora. <b>En 8 semanas está en vivo y lo sabes operar tú.</b></p>
+<div class="cta up" style="--n:3"><a class="btn btn-w big" href="#aplicar">Quiero mi sesión de construcción <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6"/></svg></a><a class="btn btn-g big" href="#demo">Ver cómo se dirige</a></div>
+<p class="micro up" style="--n:3">45 minutos, gratis y por aplicación. Te quedas con lo que construyamos.</p>
+<ul class="rail up" style="--n:4" aria-label="Lo que construimos juntos"><li><i style="--d:#22d3ee"></i>Oferta</li><li><i style="--d:#4f8ef7"></i>Guiones</li><li><i style="--d:#a855f7"></i>Landing</li><li><i style="--d:#00c48c"></i>VSL</li><li><i style="--d:#f97316"></i>Video</li><li><i style="--d:#e879f9"></i>Anuncios en Meta</li><li><i style="--d:#14b8a6"></i>CRM y seguimiento</li><li><i style="--d:#a3e635"></i>Tablero</li></ul>
+</div></section>
+
+<section aria-label="El programa en corto"><div class="wrap rv"><dl class="stats">
+<div><dt>semanas para saber operarlo, desde que tus accesos están listos</dt><dd>8</dd></div>
+<div><dt>semana en la que tu campaña sale al aire</dt><dd>4<span class="it cy">ª</span></dd></div>
+<div><dt>sesiones de trabajo entre tú y Diego, de ZYX</dt><dd>1<span class="it cy">a</span>1</dd></div>
+<div><dt>clientes como máximo al mismo tiempo</dt><dd>3</dd></div>
+</dl></div></section>
+
+<!-- VSL: pega la URL de YouTube o Vimeo en data-src. Mientras esté vacío, la sección completa queda oculta. -->
+<section class="sec" id="video" hidden><div class="wrap"><h2 class="vh">Video de ZYX Contigo</h2><div class="video" id="vsl" data-src=""></div></div></section>
+
+<section class="sec glow" id="demo"><div class="wrap">
+<div class="head rv"><h2 class="h2">Tú lo pides. <span class="it cy">Claude lo arma.</span></h2><p class="lede">Elige un giro y mira cómo una sola petición se convierte en tres piezas de tu sistema. Luego pídele un cambio.</p></div>
+<div class="tabs" role="group" aria-label="Elige un giro"><p>Mi negocio es de</p><button type="button" class="tab" data-g="coach" aria-pressed="true">Coach</button><button type="button" class="tab" data-g="consultor" aria-pressed="false">Consultor</button><button type="button" class="tab" data-g="agencia" aria-pressed="false">Agencia</button><button type="button" class="tab" data-g="marca" aria-pressed="false">Marca</button></div>
+<div class="win" id="win">
+<div class="win-top"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>Claude en tu computadora</span><span>Simulación ilustrativa</span></div>
+<div class="win-in">
+<div class="talk">
+<p class="ask"><span class="vh">Tú pides: </span><span id="ask">Hazme el titular de mi landing, un anuncio y el primer WhatsApp de seguimiento. Vendo un programa 1 a 1 para directores que acaban de subir de puesto.</span></p>
+<ul class="steps" id="steps"><li>Leyó el Cerebro de tu negocio</li><li>Usó la skill de landings</li><li>Usó la skill de anuncios</li><li>Preparó el seguimiento</li></ul>
+<p class="say" id="say">Listo, aquí están las tres piezas. Revísalas y dime qué cambio. Nada se publica sin tu visto bueno.</p>
+<div class="tools"><button type="button" class="btn btn-w" id="cambio">Hazlo más directo</button><button type="button" class="btn btn-g" id="otra">Ver otra vez</button></div>
+</div>
+<div class="out" id="out">
+<article class="o-land"><div class="o-lab"><span>Tu landing</span><span>Primera pantalla</span></div><div><h3 id="lt">Dirigir por primera vez no se aprende a solas.</h3><p id="ls">Programa 1 a 1 para directores en su primer año.</p><span class="fake" id="lb">Agenda una llamada</span></div></article>
+<article class="o-ad"><div class="o-lab"><span>Tu anuncio</span><span>Meta</span></div><div class="b"><div class="who"><i aria-hidden="true"></i><div><span id="an">Tu programa</span><small>Publicidad</small></div></div><p id="at">Te ascendieron por hacer bien tu trabajo. Ahora tu trabajo es que tu equipo haga bien el suyo. De eso trata este programa 1 a 1. Toca el botón de abajo y platiquemos.</p></div><div class="bar"><span>Agenda tu llamada</span><b>Más información</b></div></article>
+<article class="o-wa"><div class="o-lab"><span>Tu seguimiento</span><span>WhatsApp</span></div><div class="b"><p class="bub"><span id="wt">Hola, Laura. Vi que pediste información del programa para directores. ¿Qué te está costando más hoy: delegar, dar retroalimentación o las juntas?</span><small aria-hidden="true">10:12 ✓✓</small></p></div></article>
+</div>
+</div></div>
+<p class="vh" role="status" id="live"></p>
+<p class="note">Los negocios, nombres y textos son ejemplos escritos para esta página. En tu sesión lo hacemos de verdad, con tu oferta y en tiempo real.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2 class="h2 rv">Cambiar una frase te cuesta <span class="it cy">cinco personas.</span></h2>
+<div class="chain">
+<div class="rv"><p class="lede">Ya sabes que necesitas anuncios, una buena página y seguimiento. El freno está en cómo se mueve: cada pieza vive con alguien distinto y ninguna avanza sola.</p><p class="lede">Un anuncio nuevo se vuelve varios días de mensajes. Así pruebas poco, y quien prueba poco aprende lento.</p><p class="want">Mientras tanto, tu agenda depende de que alguien <span class="it cy">te recomiende.</span></p></div>
+<ul class="rel rv" aria-label="Lo que contesta cada persona cuando quieres cambiar un anuncio"><li><h3>Copy</h3><p>“Mañana te paso opciones.”</p></li><li><h3>Diseño</h3><p>“¿Ese ya es el texto final?”</p></li><li><h3>Edición</h3><p>“¿En qué formato lo quieres?”</p></li><li><h3>Trafficker</h3><p>“Lo subo cuando me manden todo.”</p></li><li><h3>CRM</h3><p>“¿Y estos leads a dónde caen?”</p></li></ul>
+</div></div></section>
+
+<section class="sec" id="centro"><div class="wrap">
+<div class="head rv"><h2 class="h2">Todo sale de tu <span class="it cy">Centro de mando.</span></h2><p class="lede">Lo instalamos en tu computadora en una llamada corta, antes de tu primera sesión. Tiene tres partes.</p></div>
+<div class="bento">
+<article class="tile s6 rv"><h3>El Cerebro de tu negocio</h3><p>Lo que hoy le explicas desde cero a cada proveedor queda escrito una vez. Claude lo consulta antes de producir cualquier pieza.</p>
+<ul class="files"><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><b>Tu oferta</b><span>Qué vendes, a quién y por qué a ti</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><b>Tu cliente</b><span>Qué quiere, qué teme, cómo lo dice</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><b>Tu voz</b><span>Cómo hablas y qué nunca dirías</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><b>Tus objeciones</b><span>Lo que te preguntan antes de pagar</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg><b>Tus números</b><span>Ticket, cierre y costo por cita</span></li></ul></article>
+<article class="tile s3 rv"><h3>Las skills de ZYX</h3><p>Son instrucciones especializadas que le enseñan a Claude a trabajar cada pieza con nuestro método. Son las que usamos nosotros.</p><ul class="chips"><li>Copy</li><li>Landings</li><li>Anuncios</li><li>VSL</li><li>Video</li><li>Análisis</li></ul></article>
+<article class="tile s3 rv"><h3>Tus conexiones</h3><p>Unimos el Centro de mando con las cuentas donde vive tu negocio, siempre a tu nombre.</p><ul class="conn"><li>Tu cuenta de anuncios<span>Meta</span></li><li>Tu página<span>Landing y VSL</span></li><li>Tu CRM<span>Contactos y seguimiento</span></li></ul></article>
+<div class="tile s6 loop rv"><div><h3>Tú <span class="it">pides</span></h3><p>En español, como se lo dirías a alguien de tu equipo.</p></div><div><h3>Claude <span class="it">produce</span></h3><p>Con tu Cerebro, las skills y tus datos a la vista.</p></div><div><h3>Tú <span class="it">apruebas</span></h3><p>Corriges, decides y das el visto bueno para publicar.</p></div></div>
+</div></div></section>
+
+<section class="sec" id="semanas"><div class="wrap weeks">
+<div class="stick"><h2 class="h2" style="font-size:clamp(38px,4.8vw,72px)">Ocho semanas. <span class="it cy">Algo listo en cada una.</span></h2><p class="lede" style="margin-top:26px">Cada sesión termina con una pieza hecha. Entre sesiones avanzas tú y nosotros revisamos.</p><p style="margin-top:16px;max-width:600px">Las 8 semanas empiezan a contar cuando tus accesos están listos.</p>
+<div class="eight" id="eight" aria-hidden="true"><i style="--d:#22d3ee">1</i><i style="--d:#4f8ef7">2</i><i style="--d:#a855f7">3</i><i style="--d:#00c48c">4</i><i style="--d:#f97316">5</i><i style="--d:#e879f9">6</i><i style="--d:#14b8a6">7</i><i style="--d:#a3e635">8</i></div></div>
+<ol>
+<li class="wk" data-w="0"><p class="when">Semana 0</p><h3>Accesos</h3><p>Antes de que corra el reloj dejamos listas tus cuentas y hacemos la instalación técnica en una llamada corta. Te toma unas 2.5 horas en total.</p><ul class="list"><li>Cuentas de Meta y dominio</li><li>CRM</li><li>Claude instalado en tu computadora</li></ul></li>
+<li class="wk" data-w="1"><p class="when">Semana 1</p><h3>Centro de mando y oferta</h3><p>Cargamos lo que sabes de tu negocio y dejamos clara la oferta que vas a anunciar.</p><ul class="list"><li>Centro de mando con tu información adentro</li><li>Cerebro de tu negocio</li><li>Tu oferta por escrito</li></ul></li>
+<li class="wk" data-w="2"><p class="when">Semana 2</p><h3>Landing y guion del VSL</h3><p>Construyes tu página pidiéndola, y sales con el guion listo para grabar.</p><ul class="list"><li>Landing con aplicación</li><li>CRM básico: formulario y agenda</li><li>Guion de tu video de ventas</li></ul></li>
+<li class="wk" data-w="3"><p class="when">Semana 3</p><h3>VSL y primeros anuncios</h3><p>Grabas, editamos juntos con Claude y preparas los anuncios que van a salir.</p><ul class="list"><li>VSL montado en tu página</li><li>Primeros anuncios listos para publicar</li></ul></li>
+<li class="wk live" data-w="4"><p class="when">Semana 4</p><h3>Tu campaña sale en vivo</h3><p>Revisamos todo el camino, del anuncio al seguimiento, y la publicas tú con nosotros en la llamada.</p><ul class="list"><li>Campaña en Meta al aire</li><li>Leads cayendo en tu CRM</li></ul></li>
+<li class="wk" data-w="8"><p class="when">Semanas 5 a 8</p><h3>Leer, ajustar y soltarte</h3><p>Con datos reales ya puedes decidir. Aquí aprendes qué mover, cuándo y cómo pedirlo.</p><ul class="list"><li>Anuncios y página optimizados con lo que diga tu campaña</li><li>Seguimiento de prospectos por WhatsApp y correo</li><li>Guion de cierre para tus llamadas</li><li>Tablero para leer tu sistema de principio a fin</li></ul></li>
+</ol></div></section>
+
+<section class="sec"><div class="wrap">
+<div class="head rv"><h2 class="h2">Termina el programa. <span class="it cy">El sistema se queda.</span></h2><p class="lede">Todo se crea a tu nombre desde el día 1. No tienes que pedirnos permiso, accesos ni archivos.</p></div>
+<ul class="own rv"><li><b>Tu oferta</b><span>Escrita y lista para vender</span></li><li><b>Tu landing</b><span>Con aplicación para filtrar</span></li><li><b>Tu VSL</b><span>Guion, video y archivos</span></li><li><b>Tus anuncios</b><span>Las piezas y los textos</span></li><li><b>Tu cuenta de Meta</b><span>Con su historial completo</span></li><li><b>Tu CRM</b><span>Contactos y seguimientos</span></li><li><b>Tu tablero</b><span>Del anuncio a la venta</span></li><li><b>Tu Cerebro</b><span>Lo que Claude sabe de tu negocio</span></li></ul>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2 class="h2 rv">Cuatro caminos. <span class="it cy">Elige el que te toca.</span></h2>
+<table class="cmp rv" role="table"><caption class="vh">Comparación entre agencia, curso, programa tradicional y ZYX Contigo</caption>
+<thead role="rowgroup"><tr role="row"><td role="cell"></td><th scope="col" role="columnheader">Agencia</th><th scope="col" role="columnheader">Curso</th><th scope="col" role="columnheader">Programa tradicional</th><th scope="col" role="columnheader" class="us">ZYX Contigo</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader">Quién construye</th><td role="cell" data-c="Agencia">Su equipo, por ti</td><td role="cell" data-c="Curso">Tú, por tu cuenta</td><td role="cell" data-c="Programa tradicional">Tú, con asesoría</td><td role="cell" data-c="ZYX Contigo" class="us">Tú y Diego, 1 a 1, con Claude</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Qué aprendes</th><td role="cell" data-c="Agencia">A revisar reportes</td><td role="cell" data-c="Curso">Los pasos, en video</td><td role="cell" data-c="Programa tradicional">Cada herramienta, a mano</td><td role="cell" data-c="ZYX Contigo" class="us">A dirigir a Claude para que produzca</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Para cambiar algo</th><td role="cell" data-c="Agencia">Lo pides y esperas turno</td><td role="cell" data-c="Curso">Repasas la clase y lo intentas</td><td role="cell" data-c="Programa tradicional">Lo haces tú, pieza por pieza</td><td role="cell" data-c="ZYX Contigo" class="us">Lo pides en español, revisas y apruebas</td></tr>
+<tr role="row"><th scope="row" role="rowheader">De quién es</th><td role="cell" data-c="Agencia">Depende del contrato</td><td role="cell" data-c="Curso">Tuyo, si lo terminas</td><td role="cell" data-c="Programa tradicional">Normalmente tuyo</td><td role="cell" data-c="ZYX Contigo" class="us">Tuyo desde el día 1</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Te conviene si</th><td role="cell" data-c="Agencia">Quieres soltar todo el trabajo</td><td role="cell" data-c="Curso">Tienes más tiempo que presupuesto</td><td role="cell" data-c="Programa tradicional">Quieres dominar cada herramienta</td><td role="cell" data-c="ZYX Contigo" class="us">Quieres el sistema en vivo y saber operarlo</td></tr>
+</tbody></table>
+<p class="note">Es una comparación general. Cada proveedor trabaja distinto; pregúntale lo mismo a todos, también a nosotros.</p>
+</div></section>
+
+<section class="sec" id="formas"><div class="wrap">
+<div class="head rv"><h2 class="h2">Dos formas de <span class="it cy">construirlo.</span></h2><p class="lede">El Centro de mando y el funnel son los mismos. Las dos son 1 a 1. Con VIP trabajas un mes más y llegas más lejos.</p></div>
+<div class="plans">
+<article class="plan rv"><h3>Contigo</h3><p class="for">Para quien quiere su sistema en vivo y saber operarlo.</p><dl><div><dt>Duración</dt><dd>8 semanas</dd></div><div><dt>1 a 1 con Diego</dt><dd>1 hora cada semana, 8 en total; la primera es de 90 min. Nada en grupo.</dd></div><div><dt>Entre sesiones</dt><dd>Hasta 2 entregas por semana, respuesta en 1 día hábil. WhatsApp en horario.</dd></div><div><dt>Lo que construyes</dt><dd>Centro de mando y 1 funnel completo</dd></div><div><dt>Tu oferta</dt><dd>La dejamos clara y por escrito en la semana 1</dd></div><div><dt>Terminas con</dt><dd>Landing, VSL y anuncios en vivo, seguimiento en tu CRM, guion de cierre y tablero, y sabiendo mover cada pieza</dd></div></dl><a class="btn btn-g big" href="#aplicar">Aplicar a Contigo</a></article>
+<article class="plan vip rv"><h3>Contigo <span class="it">VIP</span></h3><p class="for">Lo mismo, con un mes más, tu oferta trabajada a fondo y más cosas por aprender.</p><dl><div><dt>Duración</dt><dd>12 semanas</dd></div><div><dt>1 a 1 con Diego</dt><dd>1 hora cada semana, 12 en total; la primera es de 90 min. Nada en grupo.</dd></div><div><dt>Entre sesiones</dt><dd>Hasta 3 entregas por semana, respuesta el mismo día hábil si llegan antes de las 12:00. WhatsApp con prioridad.</dd></div><div><dt>Lo que construyes</dt><dd>Centro de mando, 1 funnel completo y un segundo ángulo en el mes 3</dd></div><div><dt>Tu oferta</dt><dd>La revisamos a detalle y la mejoramos contigo: promesa, precio, paquete, garantía y objeciones</dd></div><div><dt>Mes 3, Escala</dt><dd>Tu clon de IA en video y voz, un agente que contesta y califica en un solo canal, capacitación para 1 persona de tu equipo y revisión de 3 llamadas de venta</dd></div></dl><a class="btn btn-w big" href="#aplicar">Aplicar a VIP</a></article>
+</div>
+<p class="note">En la sesión vemos cuál te conviene y te damos el precio exacto, por escrito, antes de que decidas.</p>
+</div></section>
+
+<section class="sec" id="garantias"><div class="wrap">
+<h2 class="h2 rv">Garantizamos lo que <span class="it cy">sí controlamos.</span></h2>
+<ol class="guar"><li class="rv"><span class="n" aria-hidden="true">1</span><h3>Primera sesión sin riesgo</h3><p>Si al terminar tu primera sesión no lo ves claro, te devolvemos el 100%. Lo pides dentro de los siguientes 5 días hábiles.</p></li><li class="rv"><span class="n" aria-hidden="true">2</span><h3>En vivo, o seguimos</h3><p>Si hiciste tu parte y a la semana 8 tu sistema no está en vivo, seguimos 1 a 1 sin costo hasta que lo esté. Tu parte: asistir a las sesiones, entregar tu material en 72 horas y tener listo el presupuesto de anuncios. Las 8 semanas cuentan desde que tus accesos están listos.</p></li><li class="rv"><span class="n" aria-hidden="true">3</span><h3>Todo es tuyo</h3><p>Cuentas, página, anuncios, contactos, archivos y Cerebro quedan a tu nombre desde el día 1.</p></li></ol>
+<div class="nop rv"><h3>No prometemos ventas, citas, ROAS ni ingresos.</h3><div><p>Eso también depende de tu oferta, tu mercado, tu presupuesto y cómo cierras. Quien te dé un número antes de conocerlos está adivinando.</p><p>Sí nos comprometemos a construirlo contigo, ponerlo en vivo y enseñarte a operarlo.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<h2 class="h2 rv">Funciona mejor si <span class="it cy">ya vendes.</span></h2>
+<div class="fit"><div class="rv"><h3>Es para ti</h3><ul class="list"><li>Eres coach, consultor, agencia o marca y ya vendes un programa, un servicio o un producto, con ticket ideal desde $30 mil pesos.</li><li>Facturas desde unos $100 mil pesos al mes.</li><li>Tú decides, o puedes traer a la sesión a quien decide contigo.</li><li>Puedes dedicarle de 5 a 6 horas por semana.</li><li>Puedes invertir al menos $15 mil pesos al mes en anuncios, que le pagas directo a Meta.</li></ul></div>
+<div class="rv"><h3>No es para ti</h3><ul class="list no"><li>Todavía no has vendido tu oferta.</li><li>Hoy no puedes invertir en anuncios.</li><li>Buscas ventas garantizadas.</li><li><span>Quieres que alguien lo haga todo. Para eso está <a href="https://zyx.mx/motor/">Motor ZYX</a>, hecho por nosotros.</span></li></ul></div></div>
+</div></section>
+
+<section class="sec glow" id="sesion"><div class="wrap center">
+<h2 class="h2 rv">Una llamada donde <span class="it cy">sí se construye.</span></h2><p class="lede rv">La sesión de construcción en vivo dura 45 minutos y es gratis. Ves el método trabajando con tu negocio antes de decidir nada.</p>
+<ol class="live3 rv"><li><i aria-hidden="true">1</i><h3>Aplicas</h3><p>Contestas once preguntas. Con eso Diego llega preparado y no pierdes la llamada explicando lo básico.</p></li><li><i aria-hidden="true">2</i><h3>Construimos en pantalla</h3><p>Diego abre Claude y arma frente a ti la primera versión de tu landing o de tus anuncios.</p></li><li><i aria-hidden="true">3</i><h3>Te la quedas</h3><p>Es tuya aunque no entres al programa. Si te interesa seguir, ahí mismo vemos plan y precio.</p></li></ol>
+</div></section>
+
+<section class="sec" id="aplicar"><div class="wrap apply">
+<div class="rv"><h2 class="h2">Aplica a tu <span class="it cy">sesión en vivo.</span></h2><p class="lede">Once preguntas, unos cuatro minutos. Si tu negocio encaja, el siguiente paso es elegir horario. Si no encaja, te decimos por qué y qué te conviene hacer.</p></div>
+<div class="shell" id="shell">
+<form id="form" novalidate><div class="f-top"><span id="cnt">Pregunta 1 de 11</span><span>Sesión en vivo</span></div><div class="prog" role="progressbar" aria-label="Avance de la aplicación" aria-valuemin="1" aria-valuemax="11" aria-valuenow="1"><span id="bar" style="transform:scaleX(.0909)"></span></div><div id="q"></div><p class="msg" id="msg" role="alert"></p><div class="acts"><button type="button" class="btn btn-g" id="back">Atrás</button><button type="submit" class="btn btn-w" id="next">Siguiente</button></div></form>
+<div class="res" id="res" hidden></div>
+<noscript><p>Para aplicar necesitas JavaScript activado. También puedes <a href="https://wa.me/524421454972">escribirnos por WhatsApp</a>.</p></noscript>
+</div></div></section>
+
+<section class="sec" id="preguntas"><div class="wrap faq">
+<h2 class="h2 rv" style="font-size:clamp(38px,4.6vw,66px)">Lo que falta <span class="it cy">por aclarar.</span></h2>
+<div>
+<details><summary>¿Cuánto cuesta?</summary><p>Depende de la forma de trabajo que te convenga. Te damos el precio exacto por escrito en la sesión, antes de que decidas y sin presión para pagar en la llamada.</p></details>
+<details><summary>¿Necesito saber de tecnología?</summary><p>Necesitas usar bien una computadora y saber explicar tu negocio. Instalamos el Centro de mando contigo en una llamada corta, antes de la primera sesión, y las peticiones se escriben en español normal. No vas a programar.</p></details>
+<details><summary>¿Qué se paga aparte?</summary><p>La suscripción de Claude, tu CRM, tu dominio y la inversión en anuncios. Se contratan a tu nombre y pagas directo a cada proveedor. Te damos la lista con montos antes de que pagues el programa.</p><p>El sistema se construye sobre un CRM específico. Si ya usas otro, lo revisamos antes de que pagues.</p><p>Para anuncios, considera al menos $15 mil pesos al mes.</p></details>
+<details><summary>¿Cuánto tiempo me va a pedir?</summary><p>De 5 a 6 horas por semana, contando sesiones y avance propio. La semana 3 pide un poco más, unas 6.5 horas, porque grabas tu video y tus anuncios. Antes de empezar, la semana de accesos te toma unas 2.5. También necesitamos tu material en máximo 72 horas para no perder el ritmo.</p></details>
+<details><summary>¿Por qué no veo casos de clientes?</summary><p>Porque este programa es nuevo y todavía no hay casos que enseñar. Preferimos decírtelo a rellenar esta página con testimonios.</p><p>Por eso la llamada es una construcción en vivo: juzgas el método con tu propio negocio y te quedas con el resultado.</p></details>
+<details><summary>¿ZYX es parte de Anthropic?</summary><p>No. Claude es un producto de Anthropic y nosotros lo usamos como cualquier cliente. ZYX es una empresa independiente, sin afiliación ni respaldo de Anthropic o de Meta.</p></details>
+<details><summary>¿En qué cambia de un curso de Claude?</summary><p>Un curso te enseña la herramienta. Aquí sales con tu oferta, tu página, tu VSL y tu campaña en vivo, construidos 1 a 1. Aprendes a dirigir a Claude mientras haces el trabajo real.</p></details>
+<details><summary>¿Quién da las sesiones?</summary><p>Diego, de ZYX. Por eso trabajamos con un máximo de 3 clientes al mismo tiempo.</p></details>
+<details><summary>¿Y si Claude se equivoca?</summary><p>Pasa, y por eso apruebas tú. Una parte del programa es aprender a revisar: qué datos comprobar, qué promesas quitar y cómo pedir la corrección. Nada sale al público sin tu visto bueno.</p></details>
+<details><summary>¿Qué pasa cuando termina?</summary><p>Te quedas con el sistema y lo operas tú. Si quieres, puedes seguir con una sesión al mes, o pasar a Motor ZYX para que lo llevemos nosotros. Ninguna de las dos es obligatoria.</p></details>
+</div></div></section>
+
+<section class="end"><div class="wrap rv"><h2><span>Trae tu oferta.</span> <span class="it cy">Sal con algo hecho.</span></h2><div class="cta"><a class="btn btn-w big" href="#aplicar">Quiero mi sesión de construcción <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6"/></svg></a></div><p class="micro">45 minutos, gratis y por aplicación.</p></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot"><div><a class="logo" href="https://zyx.mx/" style="font-size:28px" aria-label="ZYX, sitio principal">ZYX</a><p>Tu sistema de clientes, construido contigo. Querétaro, México.</p></div><nav aria-label="Pie de página"><a href="https://zyx.mx/">zyx.mx</a><a href="https://zyx.mx/motor/">Motor ZYX</a><a href="https://wa.me/524421454972" target="_blank" rel="noopener">WhatsApp</a><a href="https://zyx.mx/politicas/">Aviso de privacidad</a></nav></div>
+<div class="mega" aria-hidden="true"><span>ZYX</span></div>
+<div class="legal"><p>ZYX es una empresa independiente. No está afiliada, patrocinada ni respaldada por Anthropic ni por Meta. Claude es una marca de Anthropic. Los resultados dependen de cada negocio y no están garantizados.</p><span>© 2026 ZYX</span></div>
+</div></footer>
+<script>
+(()=>{'use strict';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- Aparición de secciones y menú ---------- */
+document.documentElement.classList.add('js');
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target);}}),{threshold:.06});
+$$('.rv').forEach(e=>seen.observe(e));
+const burger=$('.burger'),menu=$('#menu');
+const toggle=open=>{menu.classList.toggle('open',open);burger.setAttribute('aria-expanded',String(open));};
+burger.addEventListener('click',()=>toggle(!menu.classList.contains('open')));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))toggle(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){toggle(false);burger.focus();}});
+document.addEventListener('click',e=>{if(!e.target.closest('.pill'))toggle(false);});
+
+/* ---------- VSL ---------- */
+const vsl=$('#vsl');
+function embedUrl(raw){
+  try{
+    const u=new URL(raw),last=u.pathname.split('/').filter(Boolean).pop()||'';
+    if(/(^|\.)(youtube\.com|youtu\.be|youtube-nocookie\.com)$/.test(u.hostname)){const id=u.searchParams.get('v')||last;return /^[\w-]{11}$/.test(id)?'https://www.youtube-nocookie.com/embed/'+id:'';}
+    if(/(^|\.)vimeo\.com$/.test(u.hostname))return /^\d+$/.test(last)?'https://player.vimeo.com/video/'+last:'';
+  }catch{/* URL inválida: la sección se queda oculta */}
+  return '';
+}
+const src=embedUrl(vsl.dataset.src.trim());
+if(src){const f=document.createElement('iframe');f.src=src;f.title='Cómo funciona ZYX Contigo';f.loading='lazy';f.allow='fullscreen; picture-in-picture';f.allowFullscreen=true;vsl.append(f);$('#video').hidden=false;}
+
+/* ---------- Los 8 puntos se encienden con las semanas ---------- */
+const dots=$$('#eight i'),weeks=$$('.wk');
+function lightWeeks(){
+  const line=innerHeight*.62;
+  const now=weeks.reduce((max,w)=>w.getBoundingClientRect().top<line?Number(w.dataset.w):max,0);
+  dots.forEach((d,i)=>d.classList.toggle('on',i<now));
+}
+let ticking=false;
+addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{lightWeeks();ticking=false;});},{passive:true});
+lightWeeks();
+
+/* ---------- Demo: simulación ilustrativa, no llama a ningún modelo ---------- */
+const PEDIR='Hazme el titular de mi landing, un anuncio y el primer WhatsApp de seguimiento. ';
+const CAMBIO='Me gusta. Ahora hazlo más directo y más corto, en las tres piezas.';
+const DEMO={
+ coach:{ask:'Vendo un programa 1 a 1 para directores que acaban de subir de puesto.',name:'Tu programa',btn:'Agenda una llamada',v:[
+  {t:'Dirigir por primera vez no se aprende a solas.',s:'Programa 1 a 1 para directores en su primer año.',a:'Te ascendieron por hacer bien tu trabajo. Ahora tu trabajo es que tu equipo haga bien el suyo. De eso trata este programa 1 a 1. Toca el botón de abajo y platiquemos.',w:'Hola, Laura. Vi que pediste información del programa para directores. ¿Qué te está costando más hoy: delegar, dar retroalimentación o las juntas?'},
+  {t:'Ya tienes el puesto. Aprende a dirigir.',s:'1 a 1, para directores en su primer año.',a:'Puesto nuevo, equipo nuevo y cero manual. Lo trabajamos 1 a 1. Toca el botón de abajo.',w:'Hola, Laura. ¿Qué te urge más: delegar, retroalimentar o las juntas? Con eso te digo si el programa es para ti.'}]},
+ consultor:{ask:'Doy consultoría de costos para restaurantes con dos o más sucursales.',name:'Tu consultoría',btn:'Pide tu revisión',v:[
+  {t:'Tu restaurante vende. Encuentra a dónde se va el dinero.',s:'Consultoría de costos para restaurantes con dos o más sucursales.',a:'El mismo menú, dos sucursales y costos distintos. Revisamos contigo recetas, compras y merma, y sales con una lista de qué corregir primero. Toca el botón de abajo.',w:'Hola, Marco. Gracias por escribir. Para llegar preparado a la llamada: ¿cuántas sucursales tienes y cada cuánto haces inventario?'},
+  {t:'Dos sucursales. Un solo control de costos.',s:'Consultoría de costos para restaurantes.',a:'¿Cuánto te cuesta cada plato en cada sucursal? Lo calculamos contigo. Toca el botón de abajo.',w:'Hola, Marco. Dos preguntas rápidas: ¿cuántas sucursales tienes y cada cuánto inventarías?'}]},
+ agencia:{ask:'Tengo una agencia de branding para marcas de alimentos que van a entrar al súper.',name:'Tu agencia',btn:'Cuéntanos de tu marca',v:[
+  {t:'Que tu empaque se defienda solo en el anaquel.',s:'Marca y empaque para alimentos que van a entrar al súper.',a:'En el anaquel nadie explica tu producto, lo explica el empaque. Diseñamos marca y empaque para alimentos que están por entrar al súper. Toca el botón de abajo y cuéntanos en qué vas.',w:'Hola, Sofía. Qué gusto leerte. ¿Ya tienes fecha para entrar a tienda o siguen en pláticas? Con eso te digo qué conviene diseñar primero.'},
+  {t:'Tu empaque vende cuando tú no estás.',s:'Marca y empaque para entrar al súper.',a:'¿Vas a entrar al súper? Primero revisemos tu empaque. Toca el botón de abajo.',w:'Hola, Sofía. ¿Ya tienes fecha para entrar a tienda? Con eso te digo por dónde empezar.'}]},
+ marca:{ask:'Tengo una marca de muebles a la medida para gente que está remodelando.',name:'Tu marca',btn:'Agenda tu asesoría',v:[
+  {t:'El mueble que sí cabe, porque se hizo para ahí.',s:'Muebles a la medida para casas en remodelación.',a:'Lo mediste, lo compraste y no cupo. Aquí empezamos al revés: primero tu espacio y después el mueble. Toca el botón de abajo para agendar tu asesoría.',w:'Hola, Daniel. Gracias por tu interés. ¿Me compartes una foto del espacio y las medidas aproximadas? Con eso preparo tu asesoría.'},
+  {t:'Primero tu espacio. Después el mueble.',s:'Muebles hechos a tu medida.',a:'¿Estás remodelando? Manda tus medidas antes de comprar. Toca el botón de abajo.',w:'Hola, Daniel. Mándame una foto y las medidas del espacio, y preparo tu asesoría.'}]}
+};
+const PASOS=[['Leyó el Cerebro de tu negocio','Usó la skill de landings','Usó la skill de anuncios','Preparó el seguimiento'],['Revisó tu voz en el Cerebro','Recortó el titular','Reescribió el anuncio','Ajustó el seguimiento']];
+const LISTO=['Listo, aquí están las tres piezas. Revísalas y dime qué cambio. Nada se publica sin tu visto bueno.','Quedó más corto en las tres piezas. Si te gusta, lo apruebas y seguimos. Si no, pídeme otra versión.'];
+const win=$('#win'),wait=ms=>new Promise(r=>setTimeout(r,ms));
+let giro='coach',ver=0,turn=0;
+function fill(){
+  const d=DEMO[giro],v=d.v[ver];
+  const put=(id,text)=>{$(id).textContent=text;};
+  put('#lt',v.t);put('#ls',v.s);put('#lb',d.btn);put('#an',d.name);put('#at',v.a);put('#wt',v.w);put('#say',LISTO[ver]);
+  $$('#steps li').forEach((li,i)=>{li.textContent=PASOS[ver][i];});
+  put('#cambio',ver?'Volver a la primera versión':'Hazlo más directo');
+}
+async function play(){
+  const me=++turn,stale=()=>me!==turn,text=ver?CAMBIO:PEDIR+DEMO[giro].ask,ask=$('#ask');
+  fill();
+  const parts=[...$$('#steps li'),$('#say'),...$$('#out>article')];
+  parts.forEach(p=>p.classList.remove('ok'));
+  if(quiet){ask.textContent=text;win.classList.remove('run');$('#live').textContent='Listo. '+DEMO[giro].v[ver].t;return;}
+  win.classList.add('run');
+  /* El texto completo ocupa su lugar desde el inicio para que la ventana no brinque. */
+  const shown=document.createElement('span'),rest=document.createElement('span');rest.className='rest';rest.setAttribute('aria-hidden','true');ask.replaceChildren(shown,rest);rest.textContent=text;
+  await wait(250);
+  for(let i=2;i<text.length+2;i+=2){if(stale())return;shown.textContent=text.slice(0,i);rest.textContent=text.slice(i);await wait(16);}
+  const [land,ad,wa]=$$('#out>article'),steps=$$('#steps li');
+  for(const [el,then] of [[steps[0],null],[steps[1],land],[steps[2],ad],[steps[3],wa],[$('#say'),null]]){
+    await wait(480);if(stale())return;el.classList.add('ok');
+    if(then){await wait(180);if(stale())return;then.classList.add('ok');}
+  }
+  $('#live').textContent='Listo. Titular: '+DEMO[giro].v[ver].t;
+}
+$$('.tab').forEach(b=>b.addEventListener('click',()=>{giro=b.dataset.g;ver=0;$$('.tab').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));play();}));
+$('#cambio').addEventListener('click',()=>{ver=ver?0:1;play();});
+$('#otra').addEventListener('click',play);
+new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){o.disconnect();if(turn===0)play();}},{threshold:.2}).observe(win);
+
+/* ---------- Aplicación ----------
+   HOY NO ENVÍA DATOS A NINGÚN SERVIDOR. Todo se evalúa en el navegador. */
+const CALENDARIO='';  /* URL del calendario; al ponerla, quien califica verá el botón para elegir horario. */
+const CONECTADO=false; /* Cambiar a true al conectar el receptor en entregar(). Quita el aviso de revisión. */
+const WA='https://wa.me/524421454972?text=';
+const Q=[
+ {k:'vende',t:'¿Qué tipo de negocio tienes?',o:['Coaching o mentoría','Consultoría','Servicios de agencia','Cursos o formación','Productos de mi marca','Todavía no vendo'],no:['Todavía no vendo']},
+ {k:'oferta',t:'¿Qué vendes y a quién?',h:'Con dos líneas basta.',libre:true},
+ {k:'factura',t:'¿Cuánto factura tu negocio al mes?',h:'Un aproximado en pesos es suficiente.',o:['Menos de $100 mil','$100 a $300 mil','$300 mil a $1 millón','Más de $1 millón'],no:['Menos de $100 mil']},
+ {k:'ticket',t:'¿Cuánto paga un cliente por lo que quieres vender?',o:['Menos de $15 mil','$15 a $30 mil','$30 a $50 mil','Más de $50 mil'],no:['Menos de $15 mil'],rev:['$15 a $30 mil']},
+ {k:'freno',t:'¿Qué te está frenando para conseguir más clientes?',h:'Cuéntalo como se lo dirías a un amigo.',libre:true},
+ {k:'crm',t:'¿Usas ya un CRM? ¿Cuál?',o:['No','GoHighLevel','Otro'],cual:'Otro'},
+ {k:'ads',t:'¿Cuánto puedes invertir al mes en anuncios?',h:'Va aparte del programa y se lo pagas directo a Meta.',o:['Por ahora nada','Menos de $15 mil','$15 a $30 mil','Más de $30 mil'],no:['Por ahora nada','Menos de $15 mil']},
+ {k:'decide',t:'¿Quién decide si entran al programa?',h:'Si alguien más decide contigo, puede entrar a la sesión.',o:['Yo','Con mi socio','Otra persona']},
+ {k:'horas',t:'¿Cuántas horas por semana le puedes dedicar?',h:'Cuentan las sesiones y tu avance entre una y otra.',o:['Menos de 5','5 a 6','Más de 6'],no:['Menos de 5']},
+ {k:'cuando',t:'Si te hace sentido, ¿cuándo quieres empezar?',o:['Este mes','En 1 a 3 meses','Solo estoy viendo'],no:['Solo estoy viendo']}
+];
+const MOTIVO={
+ vende:'Primero conviene vender tu oferta a mano a unos cuantos clientes. Con eso ya hay algo probado que anunciar.',
+ factura:'El programa rinde más desde unos $100 mil pesos al mes. Antes de eso, enfócate en repetir las ventas que ya haces.',
+ ticket:'Con un ticket menor a $15 mil pesos es difícil que cuadre pagar anuncios y llamadas. Revisa si puedes armar una versión de más valor.',
+ ads:'Sin al menos $15 mil pesos al mes para anuncios, la campaña junta muy pocos datos para aprender. Conviene esperar a tener ese presupuesto.',
+ horas:'Con menos de 5 horas por semana el sistema se te va a atorar. Motor ZYX puede quedarte mejor, porque lo hacemos nosotros.',
+ cuando:'Guarda esta página y aplica cuando tengas fecha. Así lo que construyamos en la llamada lo usas de inmediato.'
+};
+const TOTAL=Q.length+1,CAMPOS=[
+ {k:'nombre',l:'Tu nombre',ty:'text',ac:'name',ok:v=>v.length>=2,e:'Escribe tu nombre.'},
+ {k:'tel',l:'WhatsApp, 10 dígitos',ty:'tel',ac:'tel-national',ok:v=>/^\d{10}$/.test(v.replace(/\D/g,'')),e:'Escribe los 10 dígitos, sin lada de país.'},
+ {k:'email',l:'Correo',ty:'email',ac:'email',ok:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),e:'Revisa el correo, falta algo.'},
+ {k:'negocio',l:'Nombre de tu negocio',ty:'text',ac:'organization',ok:v=>v.length>=2,e:'Escribe el nombre de tu negocio.'},
+ {k:'web',l:'Página o Instagram (opcional)',ty:'text',ac:'off',ok:()=>true,e:'',w:true}
+];
+let step=0,answers={},contact={},consent=false,moving=false;
+const form=$('#form'),msg=$('#msg');
+const make=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e;};
+/* Si el título de la pregunta quedó fuera de la vista o bajo la barra, sube al inicio del formulario. */
+function mostrar(){const y=$('#q-title').getBoundingClientRect().top;if(y<90||y>innerHeight*.7)$('#shell').scrollIntoView({behavior:quiet?'auto':'smooth',block:'start'});}
+function render(focus){
+  moving=false;msg.textContent='';
+  $('#cnt').textContent='Pregunta '+(step+1)+' de '+TOTAL;$('#bar').style.transform='scaleX('+(step+1)/TOTAL+')';$('.prog').setAttribute('aria-valuenow',String(step+1));
+  $('#back').disabled=step===0;$('#next').textContent=step===TOTAL-1?'Ver mi resultado':'Siguiente';
+  const legend=make('legend',{id:'q-title',tabIndex:-1,textContent:step<Q.length?Q[step].t:'¿Con quién hablamos?'}),set=make('fieldset',{},legend);
+  if(step<Q.length)(Q[step].libre?renderText:renderOptions)(set,Q[step]);else renderContact(set);
+  $('#q').replaceChildren(set);if(focus){legend.focus({preventScroll:true});mostrar();}
+}
+const responder=(k,v)=>{answers={...answers,[k]:v};msg.textContent='';};
+function renderText(set,q){
+  const area=make('textarea',{id:'t-'+q.k,rows:4,maxLength:600,value:answers[q.k]||''});
+  area.setAttribute('aria-labelledby','q-title');area.setAttribute('aria-describedby','q-hint');
+  area.addEventListener('input',()=>responder(q.k,area.value));
+  set.append(make('p',{id:'q-hint',className:'hint',textContent:q.h}),area);
+}
+/* Falta respuesta: texto muy corto, sin opción elegida, o "Otro" sin decir cuál. */
+function pendiente(q){
+  const v=(answers[q.k]||'').trim();
+  if(q.libre)return v.length<5?'Escribe una línea para seguir.':'';
+  if(!v)return 'Elige una opción para seguir.';
+  return q.cual===v&&!(answers[q.k+'_cual']||'').trim()?'Dinos cuál usas.':'';
+}
+function renderOptions(set,q){
+  if(q.h)set.append(make('p',{className:'hint',textContent:q.h}));
+  const box=make('div',{className:'opts'});let extra=null;
+  if(q.cual){const input=make('input',{type:'text',id:'x-'+q.k,maxLength:80,value:answers[q.k+'_cual']||''});input.addEventListener('input',()=>responder(q.k+'_cual',input.value));extra=make('label',{className:'fld x',hidden:answers[q.k]!==q.cual},'¿Cuál usas?',input);}
+  q.o.forEach(text=>{
+    const b=make('button',{type:'button',className:'opt',textContent:text});b.setAttribute('aria-pressed',String(answers[q.k]===text));
+    b.addEventListener('click',()=>{if(moving)return;responder(q.k,text);[...box.children].forEach(c=>c.setAttribute('aria-pressed',String(c===b)));if(extra){extra.hidden=text!==q.cual;if(!extra.hidden){extra.querySelector('input').focus();return;}}moving=true;setTimeout(()=>{step++;render(true);},quiet?0:180);});
+    box.append(b);
+  });
+  set.append(box);if(extra)set.append(extra);
+}
+function renderContact(set){
+  const box=make('div',{className:'flds'});
+  CAMPOS.forEach(c=>{
+    const input=make('input',{id:'c-'+c.k,name:c.k,type:c.ty,autocomplete:c.ac,maxLength:120,value:contact[c.k]||'',required:!c.w});
+    if(c.k==='tel')input.inputMode='numeric';
+    const err=make('em',{id:'e-'+c.k});input.setAttribute('aria-describedby',err.id);
+    input.addEventListener('input',()=>{contact={...contact,[c.k]:input.value};input.removeAttribute('aria-invalid');err.textContent='';});
+    box.append(make('label',{className:'fld'+(c.w?' w':''),htmlFor:input.id},c.l,input,err));
+  });
+  const check=make('input',{type:'checkbox',id:'c-ok',checked:consent});check.addEventListener('change',()=>{consent=check.checked;msg.textContent='';});
+  const link=make('a',{href:'https://zyx.mx/politicas/',target:'_blank',rel:'noopener',textContent:'aviso de privacidad'});
+  set.append(box,make('label',{className:'consent'},check,make('span',{},'Acepto el ',link,' y que ZYX use mis respuestas para preparar la sesión, incluso con Claude, y me contacte por WhatsApp y correo. No incluyas datos de tus clientes.')));
+}
+function validContact(){
+  const bad=CAMPOS.filter(c=>!c.ok((contact[c.k]||'').trim()));
+  CAMPOS.forEach(c=>{const wrong=bad.includes(c);$('#e-'+c.k).textContent=wrong?c.e:'';if(wrong)$('#c-'+c.k).setAttribute('aria-invalid','true');});
+  if(bad.length){$('#c-'+bad[0].k).focus();return false;}
+  if(!consent){msg.textContent='Falta aceptar el aviso de privacidad.';$('#c-ok').focus();return false;}
+  return true;
+}
+/* Regla: "no" = no califica; "rev" = lo revisa Diego; el resto califica. Un "no" pesa más que un "rev". */
+const elegidas=lista=>Q.filter(q=>(q[lista]||[]).includes(answers[q.k])).map(q=>q.k);
+const evaluar=()=>elegidas('no').length?'no_califica':elegidas('rev').length?'revision':'califica';
+function entregar(/* {respuestas, contacto, estado} */){
+  /* >>> AQUÍ SE CONECTA EL RECEPTOR <<<
+     1. fetch(POST) al worker o webhook del CRM con {respuestas, contacto, estado}; manejar error y tiempo de espera.
+     2. Volver a calcular "estado" en el servidor. El navegador se puede manipular.
+     3. Mandar a Meta el evento Lead (API de conversiones) SOLO si estado === 'califica'.
+        'revision' y 'no_califica' no mandan evento desde aquí.
+     4. Avisar a Diego de los 'revision'. Poner CONECTADO=true y la URL en CALENDARIO. */
+}
+/* Mientras no hay receptor, la persona manda su aplicación por WhatsApp. Sin correo ni teléfono en la liga. */
+const resumen=cierre=>['Hola ZYX, soy '+contact.nombre.trim()+' de '+contact.negocio.trim()+'. Llené la aplicación de ZYX Contigo.','',...Q.filter(q=>answers[q.k]).map(q=>'• '+q.t+' '+answers[q.k]+(q.cual===answers[q.k]?': '+answers[q.k+'_cual']:'')),'',cierre].join('\n');
+function showResult(){
+  const estado=evaluar(),why=elegidas('no'),ok=estado==='califica',out=$('#res');
+  entregar({respuestas:{...answers},contacto:{...contact},estado});
+  const first=contact.nombre.trim().split(/\s+/)[0],title=make('h3',{tabIndex:-1,textContent:first+{califica:', tu negocio encaja.',revision:', Diego va a revisar tu caso.',no_califica:', hoy no te conviene entrar.'}[estado]});
+  const kids=[title];
+  if(ok){
+    kids.push(make('p',{textContent:'Falta elegir el horario de tu sesión de construcción en vivo. Son 45 minutos por videollamada.'}));
+    kids.push(make('ul',{className:'list'},make('li',{textContent:'Entra desde una computadora, para ver bien la pantalla.'}),make('li',{textContent:'Ten a la mano tu oferta y tu página actual, si tienes.'}),...(answers.decide==='Yo'?[]:[make('li',{textContent:answers.decide==='Con mi socio'?'Invita a tu socio, para que lo vean juntos.':'Invita a quien decide, para que lo vean juntos.'})])));
+    kids.push(CALENDARIO?make('a',{className:'btn btn-w big',href:CALENDARIO,target:'_blank',rel:'noopener',textContent:'Elegir mi horario'}):make('a',{className:'btn btn-w big',href:WA+encodeURIComponent(resumen('Quiero mi sesión de construcción. ¿Qué horarios tienen?')),target:'_blank',rel:'noopener',textContent:'Pedir horario por WhatsApp'}));
+  }else if(estado==='revision'){
+    kids.push(make('p',{textContent:'Vas bien en lo demás. Con un ticket de $15 a $30 mil pesos necesitas más ventas para recuperar el programa, los anuncios y las herramientas, así que Diego lo revisa a mano antes de abrirte horario.'}));
+    if(answers.decide!=='Yo')kids.push(make('p',{textContent:'Si se abre tu sesión, invita también a '+(answers.decide==='Con mi socio'?'tu socio.':'quien decide.')}));
+    kids.push(make('p',{textContent:'Mándale tu aplicación por WhatsApp y te dice si la sesión te conviene o qué haría primero.'}),make('a',{className:'btn btn-w big',href:WA+encodeURIComponent(resumen('¿Me ayudas a revisar mi caso?')),target:'_blank',rel:'noopener',textContent:'Mandar mi aplicación por WhatsApp'}));
+  }else{
+    kids.push(make('p',{textContent:'Preferimos decírtelo ahora que después de cobrarte. Esto es lo que vimos:'}));
+    kids.push(make('ul',{className:'list no'},...why.map(k=>make('li',{textContent:MOTIVO[k]}))));
+    const motor=why.length===1&&why[0]==='horas';
+    kids.push(motor?make('a',{className:'btn btn-w big',href:'https://zyx.mx/motor/',textContent:'Conocer Motor ZYX'}):make('a',{className:'btn btn-g big',href:WA+encodeURIComponent('Hola ZYX, llené la aplicación de ZYX Contigo y tengo una duda sobre mi resultado.'),target:'_blank',rel:'noopener',textContent:'Tengo una duda'}));
+  }
+  const again=make('button',{type:'button',className:'btn btn-g',textContent:'Cambiar mis respuestas'});
+  again.addEventListener('click',()=>{out.hidden=true;form.hidden=false;step=0;render(true);});
+  kids.push(make('div',{},again));
+  if(!CONECTADO)kids.push(make('p',{className:'rev',textContent:'Esta página no guarda tus respuestas. Nos llegan cuando mandas el mensaje de WhatsApp.'}));
+  out.replaceChildren(...kids);form.hidden=true;out.hidden=false;title.focus({preventScroll:true});
+  $('#shell').scrollIntoView({behavior:quiet?'auto':'smooth',block:'start'});
+}
+$('#back').addEventListener('click',()=>{if(step>0&&!moving){step--;render(true);}});
+form.addEventListener('submit',e=>{
+  e.preventDefault();if(moving)return;
+  if(step<Q.length){const falta=pendiente(Q[step]);if(falta){msg.textContent=falta;return;}step++;render(true);return;}
+  if(validContact())showResult();
+});
+render(false);
+})();
+</script>
+</body></html>
